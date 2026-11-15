@@ -7,6 +7,7 @@ To achieve these results, we tested many modern, performant languages and compil
 Flax in itself is not multi-threaded, which might seem odd in this day and age; it has a unique flags-less designed microkernel with a RISC-style instruction set specifically chosen to aid in education but without limiting anything.
 
 From the very first version, we've tried to emulate the design philosophy of early microprocessors, but that doesn't mean you can't appear to do more than one thing at a time.  With an interrupt system, unlimited timers, and a full suite of branching instructions, you can easily create as many sudo threads as you'd like, without the dangers and complexity of making everything thread-safe.
+
 The biggest problem we've had during development was discovering how to slow it down, something that the upcoming changes in Beta 1.8 are only making more difficult.  Not that we're complaining.
 
 Although Flax appears assembly-like in nature, its default instruction set excludes such things as binary operators or carry flags you'd encounter in true assembly coding.  Flax was originally designed to fill a niche role, one in education, where its reduced instruction set would promote creative thinking and problem-solving skills while still teaching low-level programming concepts.
