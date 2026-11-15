@@ -4,9 +4,9 @@ The package itself only includes three files: the 'runflax' shell script wrapper
 
 Given such a small footprint, installation only takes seconds. 
 
-**Downloading**
+### Downloading
 
-Flax is available from our 'GitHub' repository.  The latest version will be listed on the front page, but historical versions will always be available within the releases history.
+Flax is available from our '[GitHub repository](https://github.com/ryncarmichael/Flax/releases)' though a direct link to the latest version will always be listed on the front page, but historical versions will always be available within the releases history.
 
 **Copying to Preferred Directory**
 
@@ -15,7 +15,7 @@ We recommend placing the Flax executable and support files in:
 
 > 'usr/local/bin/flax'
 
-**Updating Path**
+### Updating Path
 
 Wherever you place the Flax Package, you will need to update your terminal environment with the path to your chosen installation directory.  For the recommended directory listed above, add the following to your terminal login file.
 
@@ -31,11 +31,13 @@ On Linux, replace the .zshrc with your preferred shell equivalent, for example b
 
 > echo 'export PATH="/path/to/Flax/folder:$PATH"' >> ~/.bashrc
 
-**Testing Installation**
+### Testing Installation
 
 After the above is done to test the installation, restart the terminal, then just type 'runflax' to test the installation.  If a 'file not found' message is displayed, the most probable cause is that you have either not restarted the terminal completely or the path to your installation directory is incorrect.
 
 As version 1.x of Flax is a terminal application and in essence a proof of concept which needs to constantly evolve to meet system and user requirements, it will not be code-signed, which is a process best suited to GUI releases such as the proposed Flax-GUI version.
+
+### macOS Configuration
 
 In this case, on macOS, you may need to approve the application by first selecting '**Open Anyway**' when running Flax for the first time.  In '**System Preferences / Privacy and Security**' / '**Security**' (at the very bottom), click on the '**Allow Anyway**' button to allow the Flax executable to run.  You may have to repeat the above steps for both the 'runflax' process and the 'flax' process, which is the native executable.
 
