@@ -1,6 +1,6 @@
-## Home
+### FLax Knowledge Base 
 
-- [Home](Home)
+[Home](Home)
 
 <details>
 <summary>About</summary>
