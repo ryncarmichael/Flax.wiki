@@ -13,7 +13,7 @@ Flax is available from our '[GitHub repository](https://github.com/ryncarmichael
 As version 1.0 of Flax is a console application, it is best installed somewhere in the console's search path.
 We recommend placing the Flax executable and support files in:
 
-> 'usr/local/bin/flax'
+	'usr/local/bin/flax'
 
 ### Updating Path
 
@@ -21,15 +21,15 @@ Wherever you place the Flax Package, you will need to update your terminal envir
 
 On macOS using 'zsh' as the shell, the following would be required in the '.zshrc' file in your home directory.
 
-> export PATH="/usr/local/bin/flax:$PATH"
+	export PATH="/usr/local/bin/flax:$PATH"
 
 Or use the following to make the update even easier.
 
-> echo 'export PATH="/path/to/Flax/folder:$PATH"' >> ~/.zshrc
+	echo 'export PATH="/path/to/Flax/folder:$PATH"' >> ~/.zshrc
 
 On Linux, replace the .zshrc with your preferred shell equivalent, for example bash.
 
-> echo 'export PATH="/path/to/Flax/folder:$PATH"' >> ~/.bashrc
+	echo 'export PATH="/path/to/Flax/folder:$PATH"' >> ~/.bashrc
 
 ### Testing Installation
 
@@ -43,4 +43,4 @@ In this case, on macOS, you may need to approve the application by first selecti
 
 Another possible solution to the above notification on macOS is to run the following command in the terminal, which does everything above but all in one go, though it is not always guaranteed to work.  The 'System Preferences' approach is preferred as it's more granular and shows exactly what processes you're approving.
 
-> xattr -d com.apple.quarantine <path_to_flax_executable>
+	xattr -d com.apple.quarantine <path_to_flax_executable>
