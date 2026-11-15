@@ -4,10 +4,12 @@ The package itself only includes three files: the 'runflax' shell script wrapper
 
 Given such a small footprint, installation only takes seconds. 
 
-###  Downloading
+**Downloading**
+
 Flax is available from our 'GitHub' repository.  The latest version will be listed on the front page, but historical versions will always be available within the releases history.
 
-### Copying to Preferred Directory
+**Copying to Preferred Directory**
+
 As version 1.0 of Flax is a console application, it is best installed somewhere in the console's search path.
 We recommend placing the Flax executable and support files in:
 
