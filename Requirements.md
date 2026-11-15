@@ -2,9 +2,9 @@
 <p style="margin: 0.0px 0.0px 16.0px 0.0px; font: 16.0px 'Iowan Old Style'; color: #000000"><b>Recommended System Requirements</b></p>
 
 Operating System | Operating System Version | Hardware Specifications | Release Status
--- | -- | -- | --
-MacOS | Current macOS release or the previous major release. | Apple silicon processor or x86_64 processor for Intel Macs.  2-4GB of available memory. | Beta 1.7
-Linux | Current 64-bit distribution with current system libraries. | Commonly an x86_64 or ARM64. 2-4GB of available memory. | Beta 1.7
+-- | -- | -- | :--:
+MacOS | Current macOS release or the previous major release. | Apple silicon processor or x86_64 processor for Intel Macs.  2-4GB of available memory. | Available
+Linux | Current 64-bit distribution with current system libraries. | Commonly an x86_64 or ARM64. 2-4GB of available memory. | Available
 
 
 <p style="margin: 0.0px 0.0px 16.0px 0.0px; font: 16.0px 'Iowan Old Style'; color: #000000">The only additional requirement is a terminal emulator capable of interpreting ANSI escape sequences, including colour codes; thankfully, macOS's and Linux's default terminal has native support for all without any modifications.</p>
