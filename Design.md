@@ -2,7 +2,7 @@ Flax is not just an update to an earlier version with reworked legacy code and a
 
 To say that Flax is fast would be an understatement.  Prior versions saw instructions per second counts of about one hundred million instructions at best.  The latest version regularly breaks the six hundred million barrier, making it suitable for more than just learning or as a novel toy to play with.
 
-To achieve these results, we tested many modern, performant languages and compilers by running the same performance testing code we've run ever since the very first version, before finally settling on the one language, Odin, which provided both the best performance and just clicked with the development team, allowing us to get up to speed very quickly.
+To achieve these results, we tested many modern, performant languages and compilers by running the same performance testing code we've run ever since the very first version, before finally settling on the one language, **[Odin](https://odin-lang.org)**, which provided both the best performance and just clicked with the development team, allowing us to get up to speed very quickly.
 
 Flax in itself is not multi-threaded, which might seem odd in this day and age; it has a unique flags-less designed microkernel with a RISC-style instruction set specifically chosen to aid in education but without limiting anything.
 
