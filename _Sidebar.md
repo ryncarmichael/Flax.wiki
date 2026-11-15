@@ -1,4 +1,6 @@
-[Home](Home)
+## Home
+
+- [Home](Home)
 
 ## About
 
@@ -8,7 +10,7 @@
 - [Requirements](Requirements)
 - [Security Considerations](Security-Considerations)
 
-##Installing
+## Installing
 
 - [Installation](Installation)
 - [Terminal Configuration](Terminal-Configuration)
