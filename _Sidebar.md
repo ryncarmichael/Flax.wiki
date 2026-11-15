@@ -2,7 +2,8 @@
 
 - [Home](Home)
 
-## About
+<details>
+<summary>About</summary>
 
 - [Design](Design)
 - [Limitations](Limitations)
@@ -10,7 +11,12 @@
 - [Requirements](Requirements)
 - [Security Considerations](Security-Considerations)
 
-## Installing
+</details>
+
+<details>
+<summary>Installing</summary>
 
 - [Installation](Installation)
 - [Terminal Configuration](Terminal-Configuration)
+
+</details>
