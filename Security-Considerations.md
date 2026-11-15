@@ -1,0 +1,3 @@
+Flax has been designed to adhere to all OS rules and preferences. It will not try to access areas outside of those which you have given it access to, and such areas should include no more than the documents folder in which you've chosen to store your Flax projects.  It has no need, and never will require access to the network or Internet.
+
+On this point, because of such security restrictions, Flax does not have any capability to check for updates or service patches.  That task will fall upon you as the user, though in most cases, unless there is a specific new feature or a required bug fix, there is no requirement to upgrade.
