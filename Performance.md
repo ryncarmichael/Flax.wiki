@@ -6,4 +6,4 @@ This doesn't mean that any of the prior versions were bad; they were perfect for
 
 All this benchmark really shows is there is a lot more performance headroom available in this version than the previous.
 
-<img width="90%"  alt="Screenshot 2026-11-14 at 7 13 04 pm" src="https://github.com/user-attachments/assets/a1d71052-d157-4391-8d67-a7255d7f693e" />
+<img width="100%"  alt="Screenshot 2026-11-14 at 7 13 04 pm" src="https://github.com/user-attachments/assets/a1d71052-d157-4391-8d67-a7255d7f693e" />
