@@ -10,6 +10,6 @@ Our recommended configuration on macOS for running Flax is shown below; you can 
 
 One positive side effect of making this change is a noticeable performance increase in both the terminal and Flax.
 
-**Font Choice**
+### Font Choice
 
 When configuring your terminal, you should also take into consideration the font being used.  It's best to use a mono-spaced, fixed-width font, but also one with regular, bold, italic, and bold italic styles.  We highly recommend '**Menlo**', as it has all the styles along with a huge number of specialised UTF characters.
