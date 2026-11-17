@@ -1,3 +1,7 @@
+### FLax Knowledge Base 
+
+[Home](Home)
+
 <details>
 <summary>About</summary>
 
