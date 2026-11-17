@@ -29,5 +29,7 @@
 - [Comments](Comments)
 - [Includes](Includes)
 - [Pointers](Pointers)
+- [Virtual Ports](Virtual-Ports)
+- [YIeld Phasing](Yield-Phasing)
 
 </details>
