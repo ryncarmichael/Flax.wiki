@@ -38,7 +38,7 @@ As version 1.x of Flax is a terminal application and in essence a proof of conce
 
 ### macOS Configuration
 
-On macOS, you may need to approve the application by first selecting '**Open Anyway**' when running Flax for the first time.
+On macOS, you may need to approve the application by first selecting '**Open Anyway**' when running Flax for the first time then follow the steps below.
 
 - Open '**System Preferences**' / '**Privacy and Security**' / '**Security**' (at the very bottom). 
 - Click on the '**Allow Anyway**' button to allow the Flax executable to run.
