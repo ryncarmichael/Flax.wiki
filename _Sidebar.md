@@ -29,6 +29,7 @@
 - [Comments](Comments)
 - [Includes](Includes)
 - [Pointers](Pointers)
+- [UTF Support](UTF-Support)
 - [Virtual Ports](Virtual-Ports)
 - [YIeld Phasing](Yield-Phasing)
 
