@@ -1,0 +1,3 @@
+When editing code for Flax, regardless of your choice of editor, case matters.  Everything in the Flax language is case-sensitive, including the naming of your variables, labels, and even such insignificant things as the inline compiler switches.
+
+The one and only exception to this rule is the optional command-line switch you might place after the '**runflax**' executable and your source code filename.
