@@ -1,7 +1,3 @@
-### FLax Knowledge Base 
-
-[Home](Home)
-
 <details>
 <summary>About</summary>
 
@@ -18,5 +14,15 @@
 
 - [Installation](Installation)
 - [Terminal Configuration](Terminal-Configuration)
+
+</details>
+
+<details>
+<summary>Reference</summary>
+
+- [Case Matters](Case-Matters)
+- [Code Profiling](Code-Profiling)
+- [Comments](Comments)
+- [Includes](Includes)
 
 </details>
