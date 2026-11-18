@@ -24,7 +24,7 @@
 <details>
 <summary>Editing Code</summary>
 
-- [Editor Choice](Editor Choice)
+- [Editor Choice](Editor-Choice)
 - [Style Guide](Style-Guide)
 
 </details>
@@ -57,3 +57,5 @@
 - [YIeld Phasing](Yield-Phasing)
 
 </details>
+
+	
