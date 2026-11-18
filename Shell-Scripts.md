@@ -1,0 +1,3 @@
+The '**runflax**' command is in fact a shell script wrapper for the actual Flax executable.  It's possible to run your program by just entering '**flax**' and the filename, though running Flax in this manner causes the '**-i**' switch to be ignored and the terminal will run with normal terminal blocking behaviour, not the default '**interactive mode**' provided when using '**runflax**'.
+
+It is the '**runflax**' script which places the terminal in '**interactive mode**' and intercepts the '**-i**' switch if needed; it is therefore recommended that '**runflax**' always be used as the normal method of execution.
