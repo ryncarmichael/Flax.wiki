@@ -52,10 +52,9 @@
 - [Memory Block FileIO](Memory-Block-FileIO)
 - [Pointers](Pointers)
 - [Registers](Registers)
+- [Subroutines](Subroutines)
 - [UTF Support](UTF-Support)
 - [Virtual Ports](Virtual-Ports)
 - [YIeld Phasing](Yield-Phasing)
 
 </details>
-
-	
