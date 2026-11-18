@@ -6,10 +6,9 @@ Operating System | Operating System Version | Hardware Specifications | Release 
 MacOS | Current macOS release or the previous major release. | Apple silicon processor or x86_64 processor for Intel Macs.  2-4GB of available memory. | Available
 Linux | Current 64-bit distribution with current system libraries. | Commonly an x86_64 or ARM64. 2-4GB of available memory. | Available
 
-
 The only additional requirement is a terminal emulator capable of interpreting ANSI escape sequences, including colour codes; thankfully, macOS's and Linux's default terminal has native support for all without any modifications.
 
-Previous versions of Flax have been macOS only, though moving forward, with Beta 1.7 and later we'll be adding 64-bit Linux support for both amd64 and arm64 processors.  
+Previous versions of Flax have been macOS only, though moving forward we'll be adding 64-bit Linux support for both amd64 and arm64 processors.  
 
 Windows support is not being considered at this time as Flax requires a terminal capable of interpreting UNIX-style commands, which by default Windows lacks.  It might be possible to utilise the Windows Subsystem for Linux to run Flax, though this is something we haven't tested.
 
