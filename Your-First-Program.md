@@ -72,3 +72,5 @@ The last example is the simplest of them all.  It doesn't require any of the com
 		brk
 	
 	db msg, "Hello, Flax World!\n"
+
+A point to note with this version, though: using the '**out**' method will prompt the compiler to check the string for valid printable characters, and a warning will occur if any value is found outside the printable ASCII range.
