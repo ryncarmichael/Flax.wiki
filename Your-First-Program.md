@@ -3,7 +3,6 @@ It is something of a tradition when learning a new programming language that the
 In this section, we provide three methods of achieving this result as well as a novel method of printing the string backward.  The first example uses a traditional assembly approach using a value as an offset to read each byte in the variable's memory block.  The second approach uses a loop after reading the length of the message variable, and the third an even simpler method by simply passing the contents of the variable's memory block to '**stdout**'.
 
 So the next step is to open up your favourite editor and get typing.  _(Please don't copy and paste!  That would be cheating.)_
-Hello Flax World!
 
 The first version is a traditional version where we use the value stored in the '**b**' register to iterate through the individual characters of the string until we encounter a null character or a '**0**', at which point we use the '**jz**' _(Jump on Zero)_ instruction to jump to the end label.
 
