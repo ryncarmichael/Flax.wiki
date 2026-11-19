@@ -10,7 +10,7 @@ The display of warnings can be suppressed with the '**@suppressWarnings**' compi
 
 **Multiple 'rts' instructions found without intervening labels..**
 
-> This warning indicates that multiple 'rts' instructions have been found without intervening labels, which is not considered good practise.  If the program counter was to overrun the first then execute another a possible execution stack underflow could occur resulting in a system error.
+> This warning indicates that multiple '**rts**' instructions have been found without intervening labels, which is not considered good practise.  If the program counter was to overrun the first then execute another a possible execution stack underflow could occur resulting in a system error.
 
 
 **Variable contains non-printable characters.**
