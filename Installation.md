@@ -6,7 +6,7 @@ Given such a small footprint, installation only takes seconds.
 
 ### Downloading
 
-Flax is available from our '[GitHub repository](https://github.com/ryncarmichael/Flax/releases)' though a direct link to the latest version will always be listed on the front page.  Historical versions will always be available within the releases history.
+Flax is available from our [GitHub repository](https://github.com/ryncarmichael/Flax/releases).  Historical versions are also available within the releases history.
 
 ### Copying to Preferred Directory
 
