@@ -53,6 +53,7 @@
 - [Pointers](Pointers)
 - [Registers](Registers)
 - [Subroutines](Subroutines)
+- [Timers](Timers)
 - [UTF Support](UTF-Support)
 - [Virtual Ports](Virtual-Ports)
 - [YIeld Phasing](Yield-Phasing)
