@@ -49,6 +49,8 @@
 - [Comments](Comments)
 - [Compiler Flags And Switches](Compiler-Flags-And-Switches)
 - [Constants](Constants)
+- [Error Messages And Warnings](Error-Messages-And-Warnings)
+  - [Compile Errors](Compile-Errors)
 - [Includes](Includes)
 - [Interrupt System](Interrupt-System)
 - [Memory Block FileIO](Memory-Block-FileIO)
