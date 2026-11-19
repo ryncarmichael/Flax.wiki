@@ -52,6 +52,7 @@
 - [Error Messages And Warnings](Error-Messages-And-Warnings)
   - [Compile Errors](Compile-Errors)
   - [Compile Profiling Errors](Compile-Profiling-Errors)
+  - [Compile Warnings](Compile-Warnings)
 - [Includes](Includes)
 - [Interrupt System](Interrupt-System)
 - [Memory Block FileIO](Memory-Block-FileIO)
