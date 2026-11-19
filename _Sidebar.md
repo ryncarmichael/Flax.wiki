@@ -51,6 +51,7 @@
 - [Constants](Constants)
 - [Error Messages And Warnings](Error-Messages-And-Warnings)
   - [Compile Errors](Compile-Errors)
+  - [Compile Profiling Errors](Compile-Profiling-Errors)
 - [Includes](Includes)
 - [Interrupt System](Interrupt-System)
 - [Memory Block FileIO](Memory-Block-FileIO)
