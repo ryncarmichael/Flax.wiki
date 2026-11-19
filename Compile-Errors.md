@@ -1,3 +1,6 @@
+Flax's compiler is extremely thorough in catching most errors during compilation, chiefly thanks to its custom-designed pattern-matching system, strict instruction-to-constant rules, and code profiling.  This in-depth approach results in an extensive list of error messages and warnings, which, after a little practice, you'll learn to catch yourself and easily avoid.
+
+
 **_start: label not found.**
 
 > Every Flax program requires a '**_start:**' label to indicate when in the code the program should start executing and the program counter set accordingly.  In most cases, the start label is normally placed at the start of the program, though this is not necessary.  The '**_start:**' label can be placed anywhere in your code, and the program counter will be set accordingly.
