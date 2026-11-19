@@ -47,8 +47,8 @@
 - [Case Matters](Case-Matters)
 - [Code Profiling](Code-Profiling)
 - [Comments](Comments)
-  - [Compiler Flags And Switches](Compiler-Flags-And-Switches)
-  - [Constants](Constants)
+- [Compiler Flags And Switches](Compiler-Flags-And-Switches)
+- [Constants](Constants)
 - [Includes](Includes)
 - [Interrupt System](Interrupt-System)
 - [Memory Block FileIO](Memory-Block-FileIO)
@@ -61,5 +61,3 @@
 - [YIeld Phasing](Yield-Phasing)
 
 </details>
-
-	
