@@ -47,14 +47,9 @@ Flax's compiler is extremely thorough in catching most errors during compilation
 > Indicates that a known single word compiler switch is incorrectly formatted.
 
 
-**Invalid fileIO path.**
+**FileIO path not found or invalid.**
 
-> Indicates that the supplied fileIO path does not meet the accepted naming standards.
-
-
-**FileIO path not found.**
-
-> Indicated that the specified fileIO directory cannot be found within the source code directory.
+> Indicates that the specified fileIO directory cannot be found within the source code directory or it does not meet file naming rules.
 
 
 **Incorrect usage of @fileIOPath.**
