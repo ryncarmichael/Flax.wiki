@@ -16,6 +16,6 @@ Even though you may include as many files as you wish, this does not remove the 
 
 Along with the addition of pointers and keySets, the includes system further enhances the usability of Flax, allowing it to be accepted for generalised use outside the education sector.
 
-The '**@includePath**' compiler switch is used to set a subdirectory within the parent's files directory where all includes are located.
+The '**@includePath**' compiler switch is used to set a subdirectory within the parent file directory where all includes are located.
 
 	@includePath "includes"
