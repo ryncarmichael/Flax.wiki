@@ -125,3 +125,12 @@ Flax's compiler is extremely thorough in catching most errors during compilation
 **Invalid usage of the optional @fn flag.**
 
 > Advises that the optional '**@fn**' flag has not been placed before a subroutine or function label.  '**@fn**' is only provided if your editor supports subroutine detection. It has no language use otherwise.
+
+
+**Duplicate or incorrectly structured include path.**
+
+> Indicates that a duplicate or incorrectly formatted '**@includePath**' switch has been detected.  The include path can only be set once and within the parent source file.  Flax has no support for nested include paths. 
+
+**Invalid include path.**
+
+> The specified include path can either not be found as a subdirectory of the parent source file directory or does not meet file naming requirements.
