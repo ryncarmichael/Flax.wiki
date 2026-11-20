@@ -82,9 +82,9 @@ Flax's compiler is extremely thorough in catching most errors during compilation
 > Exactly the same as the above except for an float/double type variable '**dd**'.
 
 
-**Memory block size must be a positive integer > 0.**
+**Memory block size must be a positive integer > 1.**
 
-> When defining a memory block of any size, the value specified must be an integer greater than zero.  It's pretty hard to create a memory block of a negative size.
+> When defining a memory block of any size, the value specified must be an integer greater than one.
 
 
 **Invalid Quoted String.**
