@@ -84,7 +84,7 @@ Flax's compiler is extremely thorough in catching most errors during compilation
 
 **Memory block size must be a positive integer > 1.**
 
-> When defining a memory block of any size, the value specified must be an integer greater than one.
+> When defining a memory block of any type, the value specified must be an integer greater than one.
 
 
 **Invalid Quoted String.**
