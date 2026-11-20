@@ -8,7 +8,7 @@ Flax's compiler is extremely thorough in catching most errors during compilation
 
 **Not a valid printable variable.**
 
-> Indicates that the passed variable is not a directly printable.
+> Indicates that the passed variable is not directly printable.
 
 
 
