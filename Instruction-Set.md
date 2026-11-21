@@ -1,0 +1,30 @@
+Flax has been designed with a RISC-based architecture in mind (Reduced Instruction Set Computer.) Its instruction set includes only forty-seven parent instructions (listed below), which, with variations of parameters, equates to a total of eighty-five functional opcodes or patterns.  (Their purpose, parameters, and syntax are detailed later in this section.) 
+### Instruction Set
+
+`abs, add, bell, brk, cmp, csp, dec, div, gt, hlt, idiv, in, inc, irq, jg, jgz, jl, jlz, jnz, jp, jsr, jsrnz, jsrz, jz, lda, len, lp, mod, mul, neg, nop, out, pop, popa, push, pusha, rnd, rti, rts, sqrt, sta, stb, stc, sub, sys, xch, yld`
+
+Such a reduced instruction set may at first appear limiting, but one of the goals of Flax is to teach functional programming concepts, which often require inventive solutions.  A reduced instruction set is not a limitation, though a lack of imagination and critical thinking is.
+
+This list of instructions may appear short, but it was chosen with care.  There is nothing that can't be done with creative use and careful consideration.  RISC processors, by design, often require more instructions to be run to complete a similar task than their bigger brother, the CISC processor (Complex Instruction Set Computer), but generally, they perform quicker.
+
+Each instruction, or pattern to clarify further, is a completely separate opcode on the CPU, which is just a fancy way of saying what part of the chip gets turned on when a particular instruction is run.
+
+Each of them does one thing and one thing only, and they do that one thing extremely fast.
+
+### Parameter Types
+
+Instructions within Flax are often capable of accepting a number of different parameter types.  Detailed below is the list of parameter types, and in the next section, a detailed reference of their allowed usage within Flax's instruction set.
+
+| Parameter Type | Description |
+| :-- | :-- |
+address | The address of a variable loaded in the '**A**' register using the '**lda #variableName**' syntax.
+constant | A positive or negative numeric value, either a byte, integer, floating point, or a generic constant such as '**true**', '**false**', or '**pi**'.
+word | A worded constant defined in the constants library, which will be replaced with its numeric equivalent during compilation.  Words are constrained to only function with specific instructions and can't be replaced with their numeric equivalent in code.
+label | A label name without the '**:**' suffix defined within the code and used by structured or unstructured jump instructions.
+register | One of the named system or general-purpose registers.
+pointer | When enclosed in '**[]**' brackets, the enclosed '**register**' can be used as a pointer to a variable, allowing for passing a variable address to a generic subroutine which allows addressing it without requiring its name to be specified.  This is only compatible with variable addresses and the first register on the line.
+variable | A named variable of any type defined in code using the correct variable declaration syntax.
+
+### Syntax, Patterns and Variations
+
+The following pages in this section of the knowledge base document all instructions and their valid patterns.  Each instruction is listed individually for ease of navigation and readability.
