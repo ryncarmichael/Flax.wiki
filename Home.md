@@ -9,3 +9,8 @@ From traditional or personal education, entertainment, high-speed scripting, and
 * Flax is not, and is never intended to become, a game engine.  A GUI-based version may be introduced in the future, but it will not include the complexity or feature set of a conventional game engine.
 
 * The Flax Language Project is entirely separate from the Flax Game Engine. It does not reproduce, compete with, or incorporate features from that engine. The Flax Language Project is the continuation of a language developed for educational purposes over many years.
+
+
+***
+
+### This 'Wiki' or knowledge base for 'Flax' is still under construction and doesn't yet include all the information contained within the 'System Manual'.  Please consult it for the moment if you can't find the required information here.
