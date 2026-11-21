@@ -8,12 +8,12 @@ To read from or write to a file, you first need to create a '**file**' type vari
 
 When opening a file for reading, however, the existence of the file will be checked at runtime and an error displayed if not found.
 
-Opening a file for reading:
+**Opening a file for reading:**
 
 	lda #variableName
 	in fileIO, openFile
 
-Opening a file for appending:
+**Opening a file for appending:**
 
 	lda #variableName
 	out fileIO, appendFile
@@ -30,23 +30,25 @@ fileExists | 6 | switch | Used by the fileIO subsystem to return true or false i
 fileIO | 3 | port | This is the identifier of the 'fileIO' port within the virtual port system used for all 'fileIO' operations.
 openFile | 0 | switch | Used when reading from a file to open the file and read its contents into the internal memory buffer.  The file must exist on open.
 purgeFile | 4 | switch | Discards any changes made to the memory buffer and closes the file.  No change is made to the file on disk.
-resetPointer | 5 | switch | Resets the file read or write pointer to '**0**'.  When reading from a file, this simply allows the memory buffer to be read again.  When writing, however, if the pointer is moved to an earlier position, then all values after this point will be lost.  If moved forward, then the intervening space will be filled with null '0' characters.
+resetPointer | 5 | switch | Resets the file read or write pointer to '**0**'.  When reading from a file, this simply allows the memory buffer to be read again.  When writing, however, if the pointer is moved to an earlier position, then all values after this point will be lost.  If moved forward, then the intervening space will be filled with null '**0**' characters.
 
+All operators require the file variable's memory address to be loaded in the '**A**' register with the '**lda #variableName**' syntax.
 
 Once a file is opened, all file read and write operations are performed with the '**lda**' and '**sta**' instructions exactly like any other variable type.  The only difference is that if an '**offset**' is provided, the file pointer will be moved to that point with the same considerations listed for 'resetPointer'. 
 
-Reading a file without an offset:
+**Reading a file without an offset:**
+
 	lda variableName
 
-Reading a file with and offset:
+**Reading a file with and offset:**
 
 	lda variableName, 10
 
-Writing to a file without an offset:
+**Writing to a file without an offset:**
 
 	sta variableName
 
-Writing to a file with an offset:
+**Writing to a file with an offset:**
 
 	sta variableName, 10
 
