@@ -22,6 +22,6 @@ Anything you wish. Cluster computing, general programming, entertainment, as wel
 
 Flax is not open source; it is licensed as NON-Commercial so that it can be used by anyone or any educational institution for educational purposes for free forever.  We didn't make this decision lightly.  It was done so that we could maintain the compiler and language for use in education without that core goal being diluted.
 
-A per-seat licence fee is required for business use.  Consult the 'License Agreement' at the start of this manual for more information.
+A per-seat licence fee is required for business use.  Consult the '**License Agreement**' for more information.
 
 If you wanted to support Flax, though, support options are listed on our GitHub repository.  We felt that for personal or structured educational purposes, providing Flax for free was the best fit, and you shouldn't be charged for learning.
