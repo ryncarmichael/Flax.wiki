@@ -2,7 +2,7 @@ The nice thing about assembly is there is very little in the way of formatting r
 
 Normal practice is to always have comments, variables, and labels left-justified and operational instructions indented with a single tab.  Even when you have nested loops, unless you feel it necessary for readability, nested loops are not indented any differently.
 
-There is nothing stopping you, however, from laying out the code however you wish.  The only strictly enforced rule is that only a single instruction per line is allowed, and the compiler will complain if you try.
+There is nothing stopping you, however, from laying out the code in whatever manner you wish.  The only strictly enforced rule is that only a single instruction per line is allowed, and the compiler will complain if you try.
 
 	;Example FileIO File Copy Program.
 	@fileIOPath "files"
