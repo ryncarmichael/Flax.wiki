@@ -6,6 +6,7 @@
 <summary>About</summary>
 
 - [Design](Design)
+- [License](License)
 - [Limitations](Limitations)
 - [Performance](Performance)
 - [Requirements](Requirements)
@@ -53,6 +54,8 @@
   - [Compile Errors](Compile-Errors)
   - [Compile Profiling Errors](Compile-Profiling-Errors)
   - [Compile Warnings](Compile-Warnings)
+  - [General System Errors](General-System-Errors)
+- [FileIO](FileIO)
 - [Includes](Includes)
 - [Interrupt System](Interrupt-System)
 - [Ket Sets](Key-Sets)
