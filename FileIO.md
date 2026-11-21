@@ -1,0 +1,55 @@
+Flax has inbuilt file input and output capabilities, though to adhere to file system security rules, file access is limited to the current directory or a subdirectory of where your flax files are stored.  The subdirectory is set using the '**@fileIOPath**' compiler inline switch.  Filenames are not allowed to contain path modifiers.  The fileIO directory must be created before execution.  It is NOT, created automatically by the system.
+
+**Standard FileIO**
+
+To read from or write to a file, you first need to create a '**file**' type variable which includes a quoted string with the filename.  The file does not need to exist for the variable to be created, as you may be wishing to create and write to a new file at runtime.
+
+	file variableName, "test.txt" 
+
+When opening a file for reading, however, the existence of the file will be checked at runtime and an error displayed if not found.
+
+Opening a file for reading:
+
+	lda #variableName
+	in fileIO, openFile
+
+Opening a file for appending:
+
+	lda #variableName
+	out fileIO, appendFile
+
+When opening a file for reading you use the '**in**' instruction, for output you use the '**out**' instruction.  You cannot have the file opened for read or write at the same time.
+
+| Constant | Value | Type | Purpose |
+| :--- | :---: | :---: | :--- |
+appendFile | 2 | switch | Opens a file in append mode.  When closed, the memory buffer will be appended to the existing file.
+closeFile | 1 | switch | Used when reading from or writing to a file.  It closes the file and clears the memory buffer.  When closing a new file or one opened for append, the contents of the memory buffer are written to the file.
+createFile | 3 | switch | Opens a file in create or overwrite mode.  When closed, the memory buffer will be written to the new file or overwrite the old one.
+deleteFile | 7 | switch | Used by the fileIO subsystem to control the deletion of a file from the file path.
+fileExists | 6 | switch | Used by the fileIO subsystem to return true or false if a file exists.
+fileIO | 3 | port | This is the identifier of the 'fileIO' port within the virtual port system used for all 'fileIO' operations.
+openFile | 0 | switch | Used when reading from a file to open the file and read its contents into the internal memory buffer.  The file must exist on open.
+purgeFile | 4 | switch | Discards any changes made to the memory buffer and closes the file.  No change is made to the file on disk.
+resetPointer | 5 | switch | Resets the file read or write pointer to '**0**'.  When reading from a file, this simply allows the memory buffer to be read again.  When writing, however, if the pointer is moved to an earlier position, then all values after this point will be lost.  If moved forward, then the intervening space will be filled with null '0' characters.
+
+
+Once a file is opened, all file read and write operations are performed with the '**lda**' and '**sta**' instructions exactly like any other variable type.  The only difference is that if an '**offset**' is provided, the file pointer will be moved to that point with the same considerations listed for 'resetPointer'. 
+
+Reading a file without an offset:
+	lda variableName
+
+Reading a file with and offset:
+
+	lda variableName, 10
+
+Writing to a file without an offset:
+
+	sta variableName
+
+Writing to a file with an offset:
+
+	sta variableName, 10
+
+When reading from a file, a '**-1**' will be returned when you have reached the end of the file buffer.  At this point, you can either close the file or reset the file pointer with '**resetPointer**' or use '**lda**' with an offset of '**0**'.  Doing so will allow the file buffer to be traversed again or as many times as you like.
+
+A point to note is that no change is made to the file on disk until you close the file within your Flax code.  If at any point you decide you don't want to write the changes, you could use '**out fileIO, purgeFile**' to discard any changes.
