@@ -78,5 +78,7 @@
 
 <details>
 <summary>Instruction Set Reference</summary>
-- [Instruction Set](Instruction-Set)
+- [InstructionSet](Instruction-Set)
 </details>
+	
+
