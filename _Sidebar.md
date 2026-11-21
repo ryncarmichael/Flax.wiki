@@ -57,6 +57,7 @@
   - [General System Errors](General-System-Errors)
   - [Runtime Errors](Runtime-Errors)
 - [FileIO](FileIO)
+- [Frequently Asked Questions](Frequently-Asked-Questions)
 - [Includes](Includes)
 - [Interrupt System](Interrupt-System)
 - [Ket Sets](Key-Sets)
