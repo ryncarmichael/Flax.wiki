@@ -67,10 +67,16 @@
 - [Pointers](Pointers)
 - [Registers](Registers)
 - [Subroutines](Subroutines)
+- [Terminal Control](Terminal-Control)
 - [Timers](Timers)
 - [UTF Support](UTF-Support)
 - [Variables](Variables)
 - [Virtual Ports](Virtual-Ports)
 - [YIeld Phasing](Yield-Phasing)
 
+</details>
+
+<details>
+<summary>Instruction Set Reference</summary>
+- [Instruction Set](Instruction-Set)
 </details>
