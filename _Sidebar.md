@@ -6,6 +6,7 @@
 <summary>About</summary>
 
 - [Design](Design)
+- [Frequently Asked Questions](Frequently-Asked-Questions)
 - [License](License)
 - [Limitations](Limitations)
 - [Performance](Performance)
@@ -58,7 +59,6 @@
   - [Runtime Errors](Runtime-Errors)
 - [FileIO](FileIO)
 - [Flags And Key Values Pairs](Flags-And-Key-Values-Pairs)
-- [Frequently Asked Questions](Frequently-Asked-Questions)
 - [Includes](Includes)
 - [Interrupt System](Interrupt-System)
 - [Ket Sets](Key-Sets)
