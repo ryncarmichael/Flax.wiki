@@ -62,6 +62,7 @@
 - [Includes](Includes)
 - [Interrupt System](Interrupt-System)
 - [Ket Sets](Key-Sets)
+- [Keyboard Input](Keyboard-Input)
 - [Memory Block FileIO](Memory-Block-FileIO)
 - [Pointers](Pointers)
 - [Registers](Registers)
