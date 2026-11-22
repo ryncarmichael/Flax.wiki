@@ -11,7 +11,7 @@ csp | Clears the stack pointer, effectively erasing all values held on the stack
 
 Notes
 :--
-The '**csp**' instruction is an extremely '**dangerous**' instruction.  By using it, you are effectively erasing all values currently held on the stack. This can be problematic and could result in stack underflow conditions should there be a later instruction expecting a value to be present.  With good program design, there should be no reason this instruction would ever be required.
+The '**csp**' instruction is an extremely '**dangerous**' instruction.<br><br>By using it, you are effectively erasing all values currently held on the stack.<br><br>This can be problematic and could result in stack underflow conditions should there be a later instruction expecting a value to be present.<br><br>With good program design, there should be no reason this instruction would ever be required.
 
 
 
