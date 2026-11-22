@@ -34,7 +34,7 @@ Although declarations of all types are similar, the byte is the only type capabl
 	;A byte type memory block
 	db variableName, #10
 
-If you wish to have quotes contained within your string, they are required to be '**escaped**' with a '**\**' character.  The same is true when including control characters such as line feeds.
+If you wish to have quotes contained within your string, they are required to be '**escaped**' with a '**\\**' character.  The same is true when including control characters such as line feeds.
 
 	;A quoted string with control characters
 	db variableName, "Hello, \"Flax\" World!\n"
@@ -67,7 +67,9 @@ The double variable type is a signed 64-bit floating-point value, allowing for p
 
 ### Files
 
-Within Flax, files are treated like any other variable type.  Their declaration is almost identical to that of a '**db**' quoted string.  Note: only files which are in the current directory or a subdirectory of the same will be accepted.
+Within Flax, files are treated like any other variable type.  Their declaration is almost identical to that of a '**db**' quoted string.
+
+**Note:** only files which are in the current directory or a subdirectory of the same will be accepted.
 This limitation has been added to enforce strict file system security rules.
 
 	;A file definition
