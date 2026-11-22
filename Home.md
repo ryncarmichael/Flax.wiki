@@ -1,14 +1,10 @@
-### Overview.
+## Flax Knowledge Base.
 
-Flax is a general-purpose, high-speed assembly language compiler and runtime, often used for teaching low-level programming concepts.
-Even though Flax is the latest incarnation of what was and has been developed in-house over many years and is still fit for its original purpose, Flax's new design makes it ideal for use outside of the education space as well.
-From traditional or personal education, entertainment, high-speed scripting, and even cluster-based applications.  The list of possibilities is endless.
+This Knowledge Base should provide you with all the detail you need to get started with Flax, from general information regarding Flax, downloading, installation, editor configuration, and your first program. The reference sections provide an in-depth look into the Flax system, language, and usage.
 
-* Although Flax code is assembly-like in nature, it is not assembly language in the strictest sense, as it is not tied to a specific hardware platform or CPU vendor's instruction set, and we've also been generous in including some functionality not traditionally available in native assembly.
+The general reference presents a broad, but detailed, overview of the individual sections of the system.  The Instruction Set Reference offers comprehensive information on each of the language keywords, their parameters, and usage.
 
-* Flax is not, and is never intended to become, a game engine.  A GUI-based version may be introduced in the future, but it will not include the complexity or feature set of a conventional game engine.
-
-* The Flax Language Project is entirely separate from the Flax Game Engine. It does not reproduce, compete with, or incorporate features from that engine. The Flax Language Project is the continuation of a language developed for educational purposes over many years.
+If you ever get stuck, you are always welcome to contact [The Flax Team](mailto:theflaxproject@icloud.com).
 
 
 ***
