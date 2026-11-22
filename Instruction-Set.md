@@ -19,11 +19,11 @@ Instructions within Flax are often capable of accepting a number of different pa
 | :-- | :-- |
 address | The address of a variable loaded in the '**A**' register using the '**lda #variableName**' syntax.
 constant | A positive or negative numeric value, either a byte, integer, floating point, or a generic constant such as '**true**', '**false**', or '**pi**'.
-word | A worded constant defined in the constants library, which will be replaced with its numeric equivalent during compilation.  Words are constrained to only function with specific instructions and can't be replaced with their numeric equivalent in code.
 label | A label name without the '**:**' suffix defined within the code and used by structured or unstructured jump instructions.
+pointer | When enclosed in '**[ ]**' brackets, the enclosed '**register**' can be used as a pointer to a variable, allowing for passing a variable address to a generic subroutine which allows addressing it without requiring its name to be specified.  This is only compatible with variable addresses and the first register on the line.
 register | One of the named system or general-purpose registers.
-pointer | When enclosed in '**[]**' brackets, the enclosed '**register**' can be used as a pointer to a variable, allowing for passing a variable address to a generic subroutine which allows addressing it without requiring its name to be specified.  This is only compatible with variable addresses and the first register on the line.
 variable | A named variable of any type defined in code using the correct variable declaration syntax.
+word | A worded constant defined in the constants library, which will be replaced with its numeric equivalent during compilation.  Words are constrained to only function with specific instructions and can't be replaced with their numeric equivalent in code.
 
 ### Syntax, Patterns and Variations
 
