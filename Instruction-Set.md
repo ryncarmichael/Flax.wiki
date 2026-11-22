@@ -1,4 +1,4 @@
-Flax has been designed with a RISC-based architecture in mind (Reduced Instruction Set Computer.) Its instruction set includes only forty-seven parent instructions (listed below), which, with variations of parameters, equates to a total of eighty-five functional opcodes or patterns.  (Their purpose, parameters, and syntax are detailed later in this section.) 
+Flax has been designed with a RISC-based architecture in mind (Reduced Instruction Set Computer.) Its instruction set includes only forty-seven parent instructions (listed below), which, with variations of parameters, equates to a total of eighty-five functional opcodes or patterns. Their purpose, parameters, and syntax are detailed in the following pages. 
 ### Instruction Set
 
 `abs, add, bell, brk, cmp, csp, dec, div, gt, hlt, idiv, in, inc, irq, jg, jgz, jl, jlz, jnz, jp, jsr, jsrnz, jsrz, jz, lda, len, lp, mod, mul, neg, nop, out, pop, popa, push, pusha, rnd, rti, rts, sqrt, sta, stb, stc, sub, sys, xch, yld`
@@ -13,7 +13,7 @@ Each of them does one thing and one thing only, and they do that one thing extre
 
 ### Parameter Types
 
-Instructions within Flax are often capable of accepting a number of different parameter types.  Detailed below is the list of parameter types, and in the next section, a detailed reference of their allowed usage within Flax's instruction set.
+Instructions within Flax are often capable of accepting a number of different parameter types.  Detailed below is the list of parameter types, and in the following pages, a detailed reference of their allowed usage within Flax's instruction set.
 
 | Parameter Type | Description |
 | :-- | :-- |
