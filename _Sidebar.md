@@ -84,5 +84,7 @@
 - [ADD](ADD)
 - [BELL](BELL)
 - [BRK](BRK)
+- [CSP](CSP)
+- [CMP](CMP)
 
 </details>
