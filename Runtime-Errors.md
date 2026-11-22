@@ -50,9 +50,9 @@ Any errors generated while running will commonly result in the program being ter
 > This is displayed when trying to adjust the IRQ performance when no IRQ subroutine has been defined.
 
 
-**Offset outside bounds of variable.**
+**Invalid offset or outside bounds of variable.**
 
-> Occurs when using '**lda**' or '**sta**' to read or write to a variable and the given offset is outside the bounds of the variable's memory block.
+> Occurs when using 'lda' or 'sta' to read or write to a variable and the given offset is outside the bounds of the variable's memory block or not a valid integer index.
 
 
 **Insufficient Stack Space.**
