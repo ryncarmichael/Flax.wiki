@@ -1,6 +1,6 @@
 ADD | Details
 :-- | :--
-Description: | Used to add the passed value to the value held in the '**A**' register.
+Description | Used to add the passed value to the value held in the '**A**' register.
 
 
 
