@@ -1,6 +1,4 @@
-<p style="margin: 0.0px 0.0px 16.0px 0.0px; font: 16.0px 'Iowan Old Style'; color: #000000; min-height: 22.0px"><b></b><br></p>
-
-ADD | Addition
+ADD | Details
 :-- | :--
 Description: | Used to add the passed value to the value held in the '**A**' register.
 
