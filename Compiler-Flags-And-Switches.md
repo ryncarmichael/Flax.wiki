@@ -2,8 +2,8 @@ The table below lists all the compiler flags and switches, their usage, and func
 
 | Switch | Type | Description |
 | :--- | :--- | :--- |
--c | Command Line | Restricts Flax to only compile the code and display any errors or warnings.  The '**-c**' switch overrides all other command-line switches.
--e | Command Line | Encrypts the passed flax file, saving it with the '**.eflax**' extension.  There is no way to decrypt the file, so make sure you keep a copy of your original flax source if you want to make later changes.
+-c | Command&nbsp;Line | Restricts Flax to only compile the code and display any errors or warnings.  The '**-c**' switch overrides all other command-line switches.
+-e | Command&nbsp;Line | Encrypts the passed flax file, saving it with the '**.eflax**' extension.  There is no way to decrypt the file, so make sure you keep a copy of your original flax source if you want to make later changes.
 @compileSnapShot | inline | This switch is used to tell the compiler to display a minimal snapshot of your program's compiled data.  The minimal report only includes the '**variable symbol table**' and '**system label(s)**' positions.
 @compileSnapShotFull | inline | This switch is used to tell the compiler to display a complete snapshot of your program's compiled data, including code, variables, constants, and all data stores.
 @fileIOPath | inline | Used to set the path that files are allowed to be written to during runtime.  Files are no longer allowed to contain a subdirectory.  All fileIO is now constrained to the path added on this switch '**@fileIOPath "files"**'.
