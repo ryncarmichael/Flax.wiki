@@ -1,6 +1,6 @@
 BRK | Details
 :-- | :--
-Description: | Terminates the program by setting the '**runable**' flag to false.
+Description | Terminates the program by setting the '**runable**' flag to false.
 
 
 
