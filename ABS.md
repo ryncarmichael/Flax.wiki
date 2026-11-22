@@ -4,7 +4,7 @@ Description: | Replaces the value held in the '**A**' register with its absolute
 
 
 
-Allowed Patterns | Details | BitCode
+Allowed&nbsp;Patterns | Details | BitCode
 :-- | :-- | :--:
 abs | Replaces the value held in the '**A**' register with its absolute value regardless of sign. | **77**
 
