@@ -1,6 +1,6 @@
 Bell | Details
 :-- | :--
-Description: | Plays the bell sound in the terminal.
+Description | Plays the bell sound in the terminal.
 
 
 
