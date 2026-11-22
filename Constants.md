@@ -3,7 +3,7 @@ There are three styles of constants within the Flax language: numeric constants 
 ### Generic Constants
 
 | Constant | Value | Description |
-| :-- | :-- | :-- |
+| :-- | :--: | :-- |
 false | 0 | Provides a readable replacement for the numeric representation of false, providing increased clarity to your code.
 pi | 3.1415926535 | Provides a readable replacement for the numeric value of 'PI'.
 true | 1 | Provides a readable replacement for the numeric representation of true, providing increased clarity to your code.
@@ -15,7 +15,7 @@ Constants listed in this section are what are referred to in the Flax language a
 Using the constant name rather than the value, or what is referred to as a magic number, makes your code more readable and quickly understandable should you come back to it later.
 
 | Constant | Value | Type | Instruction | Operand | Usage |
-| :-- | :-- | :-- | :-- | :-- | :-- |
+| :-- | :--: | :--: | :--: | :--: | :-- |
 appendFile | 2 | switch | fileIO | 2 | Switch to control appending to an existing file during write operations.
 autoLineFeedEnabled | 4 | flag | sys | 2 | Controls the enabled state of line feeds after numeric print operations. Overrides the 'autoSpaceEnabled' flag.
 autoPauseEnabled | 3 | flag | sys | 2 | Controls the enabled state of the auto pause system during yield phases.
