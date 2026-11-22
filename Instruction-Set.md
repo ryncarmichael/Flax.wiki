@@ -15,7 +15,7 @@ Each of them does one thing and one thing only, and they do that one thing extre
 
 Instructions within Flax are often capable of accepting a number of different parameter types.  Detailed below is the list of parameter types, and in the following pages, a detailed reference of their allowed usage within Flax's instruction set.
 
-| Parameter Type | Description |
+| Parameter&nbsp;Type | Description |
 | :-- | :-- |
 address | The address of a variable loaded in the '**A**' register using the '**lda #variableName**' syntax.
 constant | A positive or negative numeric value, either a byte, integer, floating point, or a generic constant such as '**true**', '**false**', or '**pi**'.
