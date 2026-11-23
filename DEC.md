@@ -1,4 +1,4 @@
-DEC | Details
+DEC | Decrement
 :-- | :--
 Description | Decrements the value in the '**A**' register by one.
 
