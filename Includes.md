@@ -6,7 +6,7 @@ Files being included must be located in the same directory, or a subdirectory de
 
 If the included Flax file is encrypted, then a compile error will not display the code related to the error, but it will still display the line.  This has been done to protect the intellectual property of libraries which others may have distributed.
 
-The file inclusion list is included in the full compiler snapshot for ease of debugging.
+The file inclusion list is included in the full compiler report for ease of debugging.
 
 Included files can only be included once to prevent circular inclusion conditions, and the source of the included file is inserted into the parent code at the location of the include statement.
 
