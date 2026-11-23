@@ -90,5 +90,8 @@
 - [DIV](DIV)
 - [GT](GT)
 - [HLT](HLT)
+- [IDIV](IDIV)
+- [IN](IN)
+- [INC](INC)
 
 </details>
