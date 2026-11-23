@@ -1,4 +1,4 @@
-CSP | Details
+CSP | Clear Stack Pointer
 :-- | :--
 Description: | Clears the stack pointer, effectively erasing all values held on the stack.
 
