@@ -93,5 +93,10 @@
 - [IDIV](IDIV)
 - [IN](IN)
 - [INC](INC)
+- [IRQ](IRQ)
+- [JG](JG)
+- [JGZ](JGZ)
+- [JL](JL)
+- [JLZ](JLZ)
 
 </details>
