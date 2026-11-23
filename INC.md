@@ -1,4 +1,4 @@
-INC | Details
+INC | Increment
 :-- | :--
 Description | Increments the value in the '**A**' register by one.
 
