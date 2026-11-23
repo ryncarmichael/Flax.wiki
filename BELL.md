@@ -1,4 +1,4 @@
-Bell | Details
+Bell | Bell
 :-- | :--
 Description | Plays the bell sound in the terminal.
 
