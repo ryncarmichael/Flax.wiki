@@ -1,4 +1,4 @@
-IRQ | Details
+IRQ | Trigger Interrupt
 :-- | :--
 Description | Forces the interrupt system to fire.
 
