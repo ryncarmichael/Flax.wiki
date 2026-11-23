@@ -1,6 +1,6 @@
 DEC | Details
 :-- | :--
-Description | Decrements the value in the 'A' register by one.
+Description | Decrements the value in the '**A**' register by one.
 
 
 
