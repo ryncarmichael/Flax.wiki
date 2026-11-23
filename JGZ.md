@@ -1,4 +1,4 @@
-JGZ | Jump If Greater Or Zero
+JGZ | Jump if Greater or Zero
 :-- | :--
 Description | Adjusts the value of the program counter to the position of the specified label.
 
