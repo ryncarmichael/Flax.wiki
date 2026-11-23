@@ -1,4 +1,4 @@
-GT | Details
+GT | Get Time
 :-- | :--
 Description | Retrieves the current Unix time stamp in milliseconds, and calculates the difference between the start and end times.  The main purpose is for the creation of inline timers.
 
