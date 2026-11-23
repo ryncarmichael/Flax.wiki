@@ -1,4 +1,4 @@
-JG | Details
+JG | Jump If Greater
 :-- | :--
 Description: | Adjusts the value of the program counter to the position of the specified label.
 
