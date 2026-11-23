@@ -86,5 +86,9 @@
 - [BRK](BRK)
 - [CSP](CSP)
 - [CMP](CMP)
+- [DEC](DEC)
+- [DIV](DIV)
+- [GT](GT)
+- [HLT](HLT)
 
 </details>
