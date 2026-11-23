@@ -1,7 +1,7 @@
 Flax has been designed with a RISC-based architecture in mind (Reduced Instruction Set Computer.) Its instruction set includes only forty-seven parent instructions (listed below), which, with variations of parameters, equates to a total of eighty-five functional opcodes or patterns. Their purpose, parameters, and syntax are detailed in the following pages. 
 ### Instruction Set
 
-> [abs](ABS), [add](ADD), [bell](BELL), [brk](BRK), [csp](CSP), [cmp](CMP), [dec](DEC), [div](DIV), [gt](GT), [hlt](HLT), idiv, in, inc, irq, jg, jgz, jl, jlz, jnz, jp, jsr, jsrnz, jsrz, jz, lda, len, lp, mod, mul, neg, nop, out, pop, popa, push, pusha, rnd, rti, rts, sqrt, sta, stb, stc, sub, sys, xch, yld
+> [abs](ABS), [add](ADD), [bell](BELL), [brk](BRK), [csp](CSP), [cmp](CMP), [dec](DEC), [div](DIV), [gt](GT), [hlt](HLT), [idiv](IDIV), [in](IN), [inc](INC), irq, jg, jgz, jl, jlz, jnz, jp, jsr, jsrnz, jsrz, jz, lda, len, lp, mod, mul, neg, nop, out, pop, popa, push, pusha, rnd, rti, rts, sqrt, sta, stb, stc, sub, sys, xch, yld
 
 Such a reduced instruction set may at first appear limiting, but one of the goals of Flax is to teach functional programming concepts, which often require inventive solutions.  A reduced instruction set is not a limitation, though a lack of imagination and critical thinking is.
 
