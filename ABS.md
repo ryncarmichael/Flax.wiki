@@ -1,4 +1,4 @@
-ABS | Details
+ABS | Absolute
 :-- | :--
 Description | Replaces the value held in the '**A**' register with its absolute value regardless of sign.
 
