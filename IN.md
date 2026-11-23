@@ -1,4 +1,4 @@
-IN | Details
+IN | In (Read from a port)
 :-- | :--
 Description | Reads the first byte waiting in the keyboard input stream into the 'A' register or controls operation of specified ports.
 
