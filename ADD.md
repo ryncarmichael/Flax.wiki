@@ -1,4 +1,4 @@
-ADD | Details
+ADD | Addition
 :-- | :--
 Description | Used to add the passed value to the value held in the '**A**' register.
 
