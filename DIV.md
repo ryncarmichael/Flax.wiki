@@ -1,4 +1,4 @@
-DIV | Details
+DIV | Floating Point Division
 :-- | :--
 Description: | Used to divide the value held in the '**A**' register with the passed value.
 
