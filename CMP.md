@@ -1,5 +1,5 @@
-CMP | Details
--- | --
+CMP | Compare
+:-- | :--
 Description | Used to compare the number being passed to the value held in the '**A**' register.
 
 
