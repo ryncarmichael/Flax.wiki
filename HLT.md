@@ -1,4 +1,4 @@
-HLT | Details
+HLT | Halt
 :-- | :--
 Description | Halts the entire program and awaits a key press to resume.
 
