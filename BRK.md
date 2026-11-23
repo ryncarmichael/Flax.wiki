@@ -1,4 +1,4 @@
-BRK | Details
+BRK | Break
 :-- | :--
 Description | Terminates the program by setting the '**runable**' flag to false.
 
