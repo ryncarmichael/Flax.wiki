@@ -1,4 +1,4 @@
-IDIV | Details
+IDIV | Integer Division
 :-- | :--
 Description | Integer Division.  Used to divide the value held in the '**A**' register by the passed value but only return the whole number portion.
 
