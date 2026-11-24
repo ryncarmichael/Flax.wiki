@@ -1,7 +1,7 @@
 Flax has been designed with a RISC-based architecture in mind (Reduced Instruction Set Computer.) Its instruction set includes only forty-seven parent instructions (listed below), which, with variations of parameters, equates to a total of eighty-five functional opcodes or patterns. Their purpose, parameters, and syntax are detailed in the following pages. 
 ### Instruction Set
 
-> [abs](ABS), [add](ADD), [bell](BELL), [brk](BRK), [csp](CSP), [cmp](CMP), [dec](DEC), [div](DIV), [gt](GT), [hlt](HLT), [idiv](IDIV), [in](IN), [inc](INC), [irq](IRQ), [jg](JG), [jgz](JGZ), [jl](JL), [jlz](JLZ), [jnz](JNZ), [jp](JP), [jsr](JSR), [jsznz](JSRNZ), [jsrz](JSRZ), [jz](JZ), [lda](LDA), [len](LEN), [lp](LP), [mod](MOD), [mul](MUL), [neg](NEG), [nop](NOP), [out](OUT), pop, popa, push, pusha, rnd, rti, rts, sqrt, sta, stb, stc, sub, sys, xch, yld
+> [abs](ABS), [add](ADD), [bell](BELL), [brk](BRK), [csp](CSP), [cmp](CMP), [dec](DEC), [div](DIV), [gt](GT), [hlt](HLT), [idiv](IDIV), [in](IN), [inc](INC), [irq](IRQ), [jg](JG), [jgz](JGZ), [jl](JL), [jlz](JLZ), [jnz](JNZ), [jp](JP), [jsr](JSR), [jsznz](JSRNZ), [jsrz](JSRZ), [jz](JZ), [lda](LDA), [len](LEN), [lp](LP), [mod](MOD), [mul](MUL), [neg](NEG), [nop](NOP), [out](OUT), [pop](POP), [popa](POPA), [push](PUSH), [pusha](PUSHA), [rnd](RND), [rti](RTI), [rts](RTS), sqrt, sta, stb, stc, sub, sys, xch, yld
 
 Such a reduced instruction set may at first appear limiting, but one of the goals of Flax is to teach functional programming concepts, which often require inventive solutions.  A reduced instruction set is not a limitation, though a lack of imagination and critical thinking is.
 
