@@ -104,5 +104,9 @@
 - [JSRNZ](JSRNZ)
 - [JSRZ](JSRZ)
 - [JZ](JZ)
+- [LDA](LDA)
+- [LEN](LEN)
+- [LP](LP)
+- [MOD](MOD)
 
 </details>
