@@ -12,7 +12,7 @@ jnz label | Jumps to a position in code by adjusting the value of the program co
 
 Notes
 :--
-This is considered an 'unstructured' jump and should not be used to jump in or out of a subroutine.
+This is considered an '**unstructured**' jump and should not be used to jump in or out of a subroutine.
 
 
 
