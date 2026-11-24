@@ -108,5 +108,9 @@
 - [LEN](LEN)
 - [LP](LP)
 - [MOD](MOD)
+- [MUL](MUL)
+- [NEG](NEG)
+- [NOP](NOP)
+- [OUT](OUT)
 
 </details>
