@@ -99,7 +99,7 @@
 - [JL](JL)
 - [JLZ](JLZ)
 - [JNZ](JNZ)
-- [JP](JP}
+- [JP](JP)
 - [JSR](JSR)
 - [JSRNZ](JSRNZ)
 - [JSRZ](JSRZ)
