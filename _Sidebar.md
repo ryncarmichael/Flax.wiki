@@ -112,5 +112,12 @@
 - [NEG](NEG)
 - [NOP](NOP)
 - [OUT](OUT)
+- [POP](POP)
+- [POPA](POPA)
+- [PUSH](PUSH)
+- [PUSHA](PUSHA)
+- [RND](RND)
+- [RTI](RTI)
+- [RTS](RTS)
 
 </details>
