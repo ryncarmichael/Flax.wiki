@@ -1,6 +1,6 @@
 LDA | Load Accumulator
 :-- | :--
-Description | The 'lda' instruction is used to load a value into the 'A' register from a numeric constant, another register, a variable, or the memory address of a variable if the variable name is prefixed with the '#' character. 'lda' is one of only two instructions capable of accepting an offset from the start of the variable's memory block.
+Description | The '**lda**' instruction is used to load a value into the '**A**' register from a numeric constant, another register, a variable, or the memory address of a variable if the variable name is prefixed with the '**#**' character. '**lda**' is one of only two instructions capable of accepting an offset from the start of the variable's memory block.
 
 
 Allowed&nbsp;Patterns | Details | BitCode
