@@ -98,5 +98,11 @@
 - [JGZ](JGZ)
 - [JL](JL)
 - [JLZ](JLZ)
+- [JNZ](JNZ)
+- [JP](JP}
+- [JSR](JSR)
+- [JSRNZ](JSRNZ)
+- [JSRZ](JSRZ)
+- [JZ](JZ)
 
 </details>
