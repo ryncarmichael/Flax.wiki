@@ -95,6 +95,11 @@ Any errors generated while running will commonly result in the program being ter
 > Advises that the specified filename has not been found in local directory or subdirectory.
 
 
+**File cannot be set to the specified length.**
+
+> Indicates that the file cannot be resized during a write operation to the given length.
+
+
 **File has not been opened for read.**
 
 > Occurs when you attempt to print the contents of a file to the screen but the file has not been opened in read mode.
