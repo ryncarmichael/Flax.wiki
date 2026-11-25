@@ -10,9 +10,9 @@ This section lists any general system messages which relate to the entire system
 > Along with the general system message for the same.  The Flax file is either empty and contains no code, or there was an error loading the file, in which case you should check that you have the required permissions to the file.
 
 
-**File appears encrypted but has the '.flax' extension.**
+**File is possibly encrypted or contains no executable elements.**
 
-> On examination, the source code does not contain any of the search phrases used to determine encryption.  If your file is empty or you haven't coded anything yet this might occur.  It is important that you do not encrypt your file until complete and you intend to distribute it.
+> On examination, the source code does not contain any executable elements so its encrypted state cannot be determined. If your file is empty or only contains comments this may occur.
 
 
 **File is not encrypted but has the '.eflax' extension.**
