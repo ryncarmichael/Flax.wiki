@@ -11,4 +11,4 @@ If you ever get stuck, or even just need some Flax programming help, you're alwa
 
 ***
 
-If you find any errors or omissions in the documentation, please log and issue within the issues register.
+If you find any errors or omissions in the documentation, please log an issue within the issues register.
