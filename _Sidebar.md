@@ -119,5 +119,13 @@
 - [RND](RND)
 - [RTI](RTI)
 - [RTS](RTS)
+- [SQRT](SQRT)
+- [STA](STA)
+- [STB](STB)
+- [STC](STC)
+- [SUB](SUB)
+- [SYS](SYS)
+- [XCH](XCH)
+- [YLD](YLD)
 
 </details>
