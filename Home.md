@@ -11,4 +11,4 @@ If you ever get stuck, or even just need some Flax programming help, you're alwa
 
 ***
 
-### This 'Wiki' or knowledge base for 'Flax' is still under construction and doesn't yet include all the information contained within the 'System Manual'.  Please consult it for the moment if you can't find the required information here.
+If you find any errors or omissions in the documentation, please log and issue within the issues register.
