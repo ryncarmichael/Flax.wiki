@@ -8,7 +8,7 @@ Allowed&nbsp;Patterns | Details | BitCode
 sta&nbsp;register | Stores the value in the '**A**' register into a different register. | **11**
 sta&nbsp;pointer | Stored the value in the '**A**' register into the first byte of a variable's memory block, whose address is stored in the pointer. | 12
 sta&nbsp;variable | Stores the value in the '**A**' register into the first byte of a variable's memory block. | **13**
-sta&nbsp;pointer,&nbsp;register | Stored the value in the '**A**' register into the first byte of a variable's memory block, whose address is stored in the pointer, the second register is used as an offset. | **14**
+sta&nbsp;pointer,&nbsp;register | Stored the value in the '**A**' register into a specific byte of a variable's memory block, whose address is stored in the pointer, the second register is used as an offset. | **14**
 sta&nbsp;variable,&nbsp;constant | Stores the value in the '**A**' register into a specific byte of a variable's memory block, using a numeric constant as an offset. | **15**
 sta&nbsp;variable,&nbsp;register | Stores the value in the '**A**' register into a specific byte of a variable's memory block, using the value held in another register as an offset. | **16**
 sta&nbsp;variable,&nbsp;variable | Stores the value in the '**A**' register into a specific byte of a variable's memory block, using the first byte of another variable as an offset. | **17**
