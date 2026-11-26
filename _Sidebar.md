@@ -66,6 +66,7 @@
 - [Memory Block FileIO](Memory-Block-FileIO)
 - [Pointers](Pointers)
 - [Registers](Registers)
+- [Reports](Reports)
 - [Subroutines](Subroutines)
 - [Terminal Control](Terminal-Control)
 - [Timers](Timers)
