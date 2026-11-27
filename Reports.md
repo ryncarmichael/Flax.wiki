@@ -10,7 +10,7 @@ Enabling a full compile report:
 
 Report&nbsp;Type | Optional&nbsp;Parameters | Description
 :-- | :-- | :--
-compile | full / minimal | Display a post-compile-only report with the variable symbols table, program counter and interrupt positions, included files, specified file paths, compiled code, and all the data stores, including the constants and variables.
-runtime | full / minimal | Display a post-runtime report with any information from the compile report that might have changed during the execution process.
+compile | full / minimal | Display a post-compile-only report with the variable symbols table, program counter and interrupt positions, compiled code, and all the data stores, including the constants and variables. Also included are the fileIO and Includes paths along with the included files.
+runtime | full / minimal | Display a post-runtime report with additional information and any information from the compile report that might have changed during the execution process.  You also get to see the final state of the registers, variables, execution and normal stack, and if debugging is enabled, the exit status of the program.
 
 
