@@ -10,24 +10,9 @@ This section lists any general system messages which relate to the entire system
 > Along with the general system message for the same.  The Flax file is either empty and contains no code, or there was an error loading the file, in which case you should check that you have the required permissions to the file.
 
 
-**File is possibly encrypted or contains no executable elements.**
-
-> On examination, the source code does not contain any executable elements so its encrypted state cannot be determined. If your file is empty or only contains comments this may occur.
-
-
-**File is not encrypted but has the '.eflax' extension.**
-
-> The '.**eflax**' source file provided contains unencrypted elements yet has the '.**eflax**' extension. Please rename it to '.**flax**' to correct this. If this was done in an attempt to decrypt the code, it is not possible.
-
-
 **Invalid file extension for this operation.**
 
 > Indicates that you are trying to encrypt a file which doesn't have the correct extension.  Only '.**flax**' files are allowed during this process.
-
-
-**File appears to be encrypted already.**
-
-> On examination of the file it appears to already be encrypted.  Encrypting it again would cause irreparable damage.
 
 
 **Incorrectly formatted value pair.**
