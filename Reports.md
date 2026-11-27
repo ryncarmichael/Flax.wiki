@@ -1,7 +1,7 @@
 Included with Beta 1.9 Flax now has an inbuilt reporting module which can be used to enable compile and runtime reports, and soon, a statistics report which can show you where your code spent most of its time and also the instructions used the most.  This will be helpful in optimising your code for best performance.
 
 To use the reporting system is easy: just add the '**@report**' keyword in your code followed by the report module you wish to enable.  Some reports even have an optional '**full**' or '**minimal**' parameter to adjust the style of report.
-If the second parameter '**full**' is excluded, the report will default to the minimal version.
+If the second parameter is excluded, the report will default to the minimal version.
 
 Enabling a full compile report:
 
