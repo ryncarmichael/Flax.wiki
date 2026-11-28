@@ -140,3 +140,8 @@ Any errors generated while running will commonly result in the program being ter
 > Indicates that there was a system error deleting the file.  The most likely cause is a permissions issue.
 
 
+**Invalid switch for use with FileIO 'DB' Type operations.**
+
+> Advises that the switch passed to the FileIO subsystem is not valid for use with 'DB' type variable memory blocks. (RC1 or Later)
+
+
