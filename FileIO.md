@@ -29,6 +29,7 @@ deleteFile | 7 | switch | Used by the fileIO subsystem to control the deletion o
 fileExists | 6 | switch | Used by the fileIO subsystem to return true or false if a file exists.
 fileIO | 3 | port | This is the identifier of the 'fileIO' port within the virtual port system used for all 'fileIO' operations.
 fileSize | 8| switch | Gets the size of the specified file in bytes and stores it in the '**A**' register. (RC1 or Later)
+isValidName | 9 | switch | Checks the passed name meet filename requirements.  Only valid for use with 'DB' type variables as 'FILE' type are name checked by the compiler. (RC1 or later)
 openFile | 0 | switch | Used when reading from a file to open the file and read its contents into the internal memory buffer.  The file must exist on open.
 purgeFile | 4 | switch | Discards any changes made to the memory buffer and closes the file.  No change is made to the file on disk.
 resetPointer | 5 | switch | Resets the file read or write pointer to '**0**'.  When reading from a file, this simply allows the memory buffer to be read again.  When writing, however, if the pointer is moved to an earlier position, then all values after this point will be lost.  If moved forward, then the intervening space will be filled with null '**0**' characters.
@@ -56,3 +57,5 @@ Once a file is opened, all file read and write operations are performed with the
 When reading from a file, a '**-1**' will be returned when you have reached the end of the file buffer.  At this point, you can either close the file or reset the file pointer with '**resetPointer**' or use '**lda**' with an offset of '**0**'.  Doing so will allow the file buffer to be traversed again or as many times as you like.
 
 A point to note is that no change is made to the file on disk until you close the file within your Flax code.  If at any point you decide you don't want to write the changes, you could use '**out fileIO, purgeFile**' to discard any changes.
+
+In RC1 or later you may also use a '**DB**' type variable for a limited subset of FileIO functions: '**fileExists**', '**isValidName**' and '**fileSize**' for checking purposes if you intend to later use the '**DB**' type variable in a '**keySet**' for overriding the filename on memory blocks or standard FileIO.
