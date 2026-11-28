@@ -27,7 +27,7 @@ createFile | 3 | switch | fileIO | 2 | Switch to control creation or overwriting
 debugEnabled | 1 | flag | sys | 2 | Controls the enabled state of displaying debug information after program execution.
 deleteFile | 7 | switch | out | 2 | Used by the fileIO subsystem to control the deletion of a file from the file path.
 divideByZeroErrorEnabled | 8 | flag | sys | 2 | Controls the enabled state of detecting and displaying an error on divide or modulus divide by zero.
-fileExists | 6 | switch | in | 2 | Used by the fileIO subsystem to return true or false if a file exists.
+fileExists | 6 | switch | fileIO | 2 | Used by the fileIO subsystem to return true or false if a file exists.
 fileIO | 3 | switch | in / out | 1 | Parent switch for all fileIO operations.
 flag | 1 | switch | sys | 1 | Places the 'sys' instruction in 'flag' setting mode.
 floatingPointPrecision | 3 | value | sys | 2 | Controls the setting of the floating-point precision key value pair.  This setting is only used when printing floating-point values to the console.  Internal operations utilise, however, may points of precision are required.
