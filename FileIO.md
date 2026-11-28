@@ -29,7 +29,7 @@ deleteFile | 7 | switch | Used by the fileIO subsystem to control the deletion o
 fileExists | 6 | switch | Used by the fileIO subsystem to return true or false if a file exists.
 fileIO | 3 | port | This is the identifier of the 'fileIO' port within the virtual port system used for all 'fileIO' operations.
 fileSize | 8| switch | Gets the size of the specified file in bytes and stores it in the '**A**' register. (RC1 or Later)
-isValidName | 9 | switch | Checks the passed name meet filename requirements.  Only valid for use with 'DB' type variables as 'FILE' type are name checked by the compiler. (RC1 or later)
+isValidName | 9 | switch | Checks the passed name meet filename requirements.  Only valid for use with 'DB' type variables as 'FILE' types are name checked by the compiler. (RC1 or later)
 openFile | 0 | switch | Used when reading from a file to open the file and read its contents into the internal memory buffer.  The file must exist on open.
 purgeFile | 4 | switch | Discards any changes made to the memory buffer and closes the file.  No change is made to the file on disk.
 resetPointer | 5 | switch | Resets the file read or write pointer to '**0**'.  When reading from a file, this simply allows the memory buffer to be read again.  When writing, however, if the pointer is moved to an earlier position, then all values after this point will be lost.  If moved forward, then the intervening space will be filled with null '**0**' characters.
