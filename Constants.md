@@ -29,11 +29,13 @@ deleteFile | 7 | switch | out | 2 | Used by the fileIO subsystem to control the 
 divideByZeroErrorEnabled | 8 | flag | sys | 2 | Controls the enabled state of detecting and displaying an error on divide or modulus divide by zero.
 fileExists | 6 | switch | fileIO | 2 | Used by the fileIO subsystem to return true or false if a file exists.
 fileIO | 3 | switch | in / out | 1 | Parent switch for all fileIO operations.
+fileSize | 8 | switch | fileIO | 2 | Gets the size of the specified file in bytes and stores it in the 'A' register. RC1 or later.
 flag | 1 | switch | sys | 1 | Places the 'sys' instruction in 'flag' setting mode.
 floatingPointPrecision | 3 | value | sys | 2 | Controls the setting of the floating-point precision key value pair.  This setting is only used when printing floating-point values to the console.  Internal operations utilise, however, may points of precision are required.
 hltPollingTime | 4 | value | sys | 2 | Controls the setting of the 'hlt' instruction keyboard / sleep polling frequency.
 irqEnabled | 2 | flag | sys | 2 | Controls the enabled state of the IRQ system.
 irqPerformance | 1 | value | sys | 2 | Controls the setting of the irq performance key value pair.
+isValidName | 9 | switch | fileIO | 2 | Checks the passed name meet filename requirements.  Only valid for use with 'DB' type variables as 'FILE' types are name checked by the compiler. RC1 or later.
 keyBoardBuffer | 2 | switch | in | 1 | Allows reading of the entire keyboard buffer into a defined memory block.
 memBlock | 4 | switch | in / out | 1 | Parent switch for export and import of memory block contents.
 number | 0 | switch | out | 1 | Forces the 'out' instruction to always output the value within the 'A' register as a number regardless of value.
