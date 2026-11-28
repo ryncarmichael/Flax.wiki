@@ -27,7 +27,8 @@ createFile | 3 | switch | fileIO | 2 | Switch to control creation or overwriting
 debugEnabled | 1 | flag | sys | 2 | Controls the enabled state of displaying debug information after program execution.
 deleteFile | 7 | switch | out | 2 | Used by the fileIO subsystem to control the deletion of a file from the file path.
 divideByZeroErrorEnabled | 8 | flag | sys | 2 | Controls the enabled state of detecting and displaying an error on divide or modulus divide by zero.
-fileExists | 6 | switch | fileIO | 2 | Used by the fileIO subsystem to return true or false if a file exists.
+fileExists | 6 | switch | fileIO | 2 | Used by the fileIO subsystem to return true or false if a file exists. (RC1 or later)
+fileInUse | 10 | switch | fileIO | 2 | Checks if the given filename is in use within the standard '**fileIO**' sub-system.  Result is placed in the '**A**' register.  Usable with both '**DB**' and '**FILE**' types.  (RC1 or later)
 fileIO | 3 | switch | in / out | 1 | Parent switch for all fileIO operations.
 fileSize | 8 | switch | fileIO | 2 | Gets the size of the specified file in bytes and stores it in the 'A' register. RC1 or later.
 flag | 1 | switch | sys | 1 | Places the 'sys' instruction in 'flag' setting mode.
@@ -55,3 +56,5 @@ value | 0 | switch | sys | 1 | Places the 'sys' instruction in 'value' setting m
 - 'Value' indicates the constant represents a key value pair.
 - 'Instruction' is the sub-system within Flax which uses the specified constant.
 - 'Operand' denotes the parameter position on the line of code after the instruction.
+
+Terminal-specific '**words**' for controlling terminal operation are listed in the terminal control section.
