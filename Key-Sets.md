@@ -28,4 +28,4 @@ fileName | memBlock | Allows overriding the default filename for saving or loadi
 fileName | fileIO | Allows overriding the filename for saving or loading a file, rather than using the filename specified in the variable definition.
 
 
-This functionality is still very much in development.  At present, only the above key on the '**memBlock**' keyword is available.  But with the improvements made in Beta 1.8, adding further keys is a simple process and includes far better error detection.
+This functionality is still very much in development.  At present, only the '**memBlock**' and '**fileIO**' keywords support '**keySets**'.  With the improvements made in Beta 1.8 however, adding further keys is now a simple process and includes far better error detection, so more keys will soon be added.
