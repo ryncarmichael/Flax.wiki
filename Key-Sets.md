@@ -25,5 +25,7 @@ As with everything in Flax, key names and values are case-sensitive.
 | Key Name | Instruction | Purpose |
 | :--- | :--- | :--- |
 fileName | memBlock | Allows overriding the default filename for saving or loading CSV data to/from an alternate name other than the default 'variableName.csv'
+fileName | fileIO | Allows overriding the default filename for saving or loading a file rather than the filename specified in the variable definition.
+
 
 This functionality is still very much in development.  At present, only the above key on the '**memBlock**' keyword is available.  But with the improvements made in Beta 1.8, adding further keys is a simple process and includes far better error detection.
