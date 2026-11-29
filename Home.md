@@ -4,7 +4,7 @@ This Knowledge Base should provide you with all the detail you need to get start
 
 The general reference presents a broad, but detailed, overview of the individual sections of the system.  The Instruction Set Reference offers comprehensive information on each of the language keywords, their parameters, and usage.
 
-This knowledge base is always up to date with information pertaining to the latest or upcoming release.  For older releases, please consult the included system manual.
+This knowledge base is always up to date with information pertaining to the latest or upcoming release.  For older releases, please consult the included system manual with that version.
 
 If you ever get stuck, or even just need some Flax programming help, you're always welcome to contact [The Flax Team](mailto:theflaxproject@icloud.com).
 
