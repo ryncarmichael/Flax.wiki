@@ -107,14 +107,9 @@ Flax's compiler is extremely thorough in catching most errors during compilation
 > Indicated that the filename specified after the '**@inculde**' switch does not meet the required naming standard.
 
 
-**The specified file has already been included.**
-
-> Indicated that the file being included already exists within the existing inclusions.  A file can only be included a single time to prevent circular inclusion conditions.
-
-
 **The specified file cannot be found.**
 
-> As the error suggests the file specified cannot be found in the source directory.  Files being included must exist in the same directory as the parent file, to adhere to file / path security rules and restrictions.
+> The include file specified cannot be found in the source directory.  Files being included must exist in the same directory as the parent file, or the '**@includePath**', a subdirectory of the parent directory, to adhere to file/path security rules and restrictions.
 
 
 **No variables has been defined for use with pointers.**
