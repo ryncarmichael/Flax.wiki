@@ -26,7 +26,7 @@ appendFile | 2 | switch | Opens a file in append mode.  When closed, the memory
 closeFile | 1 | switch | Used when reading from or writing to a file.  It closes the file and clears the memory buffer.  When closing a new file or one opened for append, the contents of the memory buffer are written to the file.
 createFile | 3 | switch | Opens a file in create or overwrite mode.  When closed, the memory buffer will be written to the new file or overwrite the old one.
 deleteFile | 7 | switch | Used by the fileIO subsystem to control the deletion of a file from the file path.
-fileExists | 6 | switch | Used by the fileIO subsystem to return true or false if a file exists.
+fileExists | 6 | switch | Used by the fileIO subsystem to return true or false if a file exists. Can be used with '**DB**' and '**FILE**' type variables. (RC1 or later)
 fileInUse | 10 | switch | Checks if the given filename is open within the standard fileIO sub-system.  Result is placed in the '**A**' register.  Usable with both '**DB**' and '**FILE**' types.  (RC1 or later)
 fileIO | 3 | port | This is the identifier of the 'fileIO' port within the virtual port system used for all 'fileIO' operations.
 fileSize | 8| switch | Gets the size of the specified file in bytes and stores it in the '**A**' register. (RC1 or Later)
