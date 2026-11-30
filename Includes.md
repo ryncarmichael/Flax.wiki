@@ -8,7 +8,7 @@ If the included Flax file is encrypted, then a compile error will not display th
 
 The file inclusion list is included in the full compiler report for ease of debugging.
 
-An include file, if found more than once, will not be included a second time to prevent circular inclusion conditions.  Additional inclusions will be ignored.  This no longer considered an error as you may use your include libraries in many different projects and configurations. (RC1 or later)
+An include file, if found more than once, will not be included a second time to prevent circular inclusion conditions.  Additional inclusions will be ignored.  This is no longer considered an error or even a warning as you may use your include libraries in many different projects and configurations.  (RC1 or later)
 
 The source of the included file is inserted into the parent code at the location of the include statement.
 
