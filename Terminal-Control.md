@@ -4,7 +4,7 @@ To use any of the predefined sequences or constants, you use the '**out terminal
 
 Flax provides a basic subset of escape sequences, but there is nothing stopping you from creating your own sequences with a '**db**' byte, or quoted string, type variable, and just outputting it with the '**out variableName**' syntax.
 
-Using a terminal control sequence:
+**Using a terminal control sequence:**
 
 	out terminal, brightBlue
 	
@@ -82,3 +82,40 @@ bgBrightWhite | 62 | colour | Sets the background colour for all subsequent char
 Constants in this table can only be used with the '**out terminal, word**' instruction syntax.
 
 The operation of these control sequences depends entirely on the configuration or capabilities of your terminal; none, some, or all may function as expected or not at all.  On '**macOS**' you may need to disable '**Dynamic Foreground Colours**' for the colour codes to be displayed with the correct Hue and Saturation.
+
+
+### Creating Custom ANSI Sequences
+
+If you don't wish to use any of the supplied ANSI sequences, it is easy enough to create your own.  All that is required is the creation of a '**DB**' type variable, either as a quoted string with the escape sequence or a '**DB**' value list of the required values.  The quoted string method is by far the easiest way.
+
+**Creating a custom ANSI sequence.**
+
+	db ansiSequence, "ESC[22;91m"
+
+	db ansiSequence, 27, 91, 50, 50, 59, 57, 49, 109
+
+Both the above sequences do exactly the same thing: when output to the console, they set the foreground colour to bright red.
+The quoted sequence is by far the easiest to understand, and during the compile process, the '**ESC**' characters are replaced with the numeric equivalent for escape '**27**'  Using this method and with the addition of an '**;**' between each section, you can chain sequences together into one compound sequence to perform numerous actions.
+
+The compiler also does not append a '**0**' or null terminator to any escape sequences it detects during compile.
+
+### Using a Custom ANSI Sequence
+
+Using custom ANSI sequences is far easier than you might first think.  You can either print them direct to the console with the '**out variableName**' syntax or use them as a keySet on the '**out terminal**' instruction.
+
+When used as a keySet the ANSI sequence must be held within a variable, and an error will occur if you attempt to add a keySet when a system sequence is also present.
+
+**Using a custom ANSI sequence.**
+
+	;Writing directly to the terminal
+	out ansiSequence
+
+	;Use a keySet
+	out terminal <- "ansi:ansiSequence"
+
+	;This would produce an error
+	out terminal, brightRed <- "ansi:ansiSequence"
+
+	db ansiSequence, "ESC[22;91m"
+
+
