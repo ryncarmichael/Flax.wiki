@@ -84,7 +84,7 @@ Constants in this table can only be used with the '**out terminal, word**' instr
 The operation of these control sequences depends entirely on the configuration or capabilities of your terminal; none, some, or all may function as expected or not at all.  On '**macOS**' you may need to disable '**Dynamic Foreground Colours**' for the colour codes to be displayed with the correct Hue and Saturation.
 
 
-### Creating Custom ANSI Sequences
+### Creating Custom ANSI Sequences (RC1 or later)
 
 If you don't wish to use any of the supplied ANSI sequences, it is easy enough to create your own.  All that is required is the creation of a '**DB**' type variable, either as a quoted string with the escape sequence or a '**DB**' value list of the required values.  The quoted string method is by far the easiest way.
 
