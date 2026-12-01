@@ -59,10 +59,9 @@ When reading from a file, a '**-1**' will be returned when you have reached the 
 
 A point to note is that no change is made to the file on disk until you close the file within your Flax code.  If at any point you decide you don't want to write the changes, you could use '**out fileIO, purgeFile**' to discard any changes.
 
-In RC1 or later, you may also use a '**DB**' type variable for a limited subset of FileIO functions: '**fileExists**', '**isValidName**', '**fileSize**' and '**fileInUse**' for checking purposes if you intend to later use the '**DB**' type variable's value in a '**keySet**' for overriding the filename on memory blocks or standard FileIO.
-
-
 ### Using a 'DB' style variable with FileIO. (RC1 or later)
+
+In RC1 or later, you may also use a '**DB**' type variable for a limited subset of FileIO functions: '**fileExists**', '**isValidName**', '**fileSize**' and '**fileInUse**' for checking purposes if you intend to later use the '**DB**' type variable's value in a '**keySet**' for overriding the filename on memory blocks or standard FileIO.
 
 **Checking a file exists.**
 
