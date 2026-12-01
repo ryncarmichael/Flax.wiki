@@ -25,8 +25,8 @@ As with everything in Flax, key names and values are case-sensitive.
 | Key Name | Instruction | Purpose |
 | :--- | :--- | :--- |
 fileName | memBlock | Allows overriding the default filename for saving or loading CSV data to/from an alternate name other than the default 'variableName.csv'
-fileName | fileIO | Allows overriding the filename for saving or loading a file, rather than using the filename specified in the variable definition.
-ansi | terminal | Allows the output of a custom '**ANSI**' sequence defined in a '**DB**' type variable, either as a quoted string or a list.
+fileName | fileIO | Allows overriding the filename for saving or loading a file, rather than using the filename specified in the variable definition. (RC1 or later)
+ansi | terminal | Allows the output of a custom '**ANSI**' sequence defined in a '**DB**' type variable, either as a quoted string or a list. (RC1 or later)
 
 
 This functionality is still very much in development.  At present, only the '**memBlock**', '**fileIO**' and the '**terminal**' keywords support '**keySets**'.  With the improvements made in Beta 1.8 however, adding further keys is now a simple process and includes far better error detection, so more keys will soon be added.
