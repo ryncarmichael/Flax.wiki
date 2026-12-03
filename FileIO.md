@@ -63,6 +63,8 @@ A point to note is that no change is made to the file on disk until you close th
 
 In RC1 or later, you may also use a '**DB**' type variable for a limited subset of FileIO functions: '**fileExists**', '**isValidName**', '**fileSize**' and '**fileInUse**' for checking purposes if you intend to later use the '**DB**' type variable's value in a '**keySet**' for overriding the filename on memory blocks or standard FileIO.
 
+When using any of these '**db**' style checks with FileIO, however, a '**keySet**' is not allowed to be attached to the '**fileIO**' instruction.
+
 **Checking a file exists.**
 
 	lda #myFile
