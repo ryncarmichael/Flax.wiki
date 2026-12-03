@@ -42,7 +42,7 @@ This section lists any general system messages which relate to the entire system
 
 **Unexpected keySet key type.**
 
-> Indicates that although a valid key type it was not expected for use on the given instruction.
+> Indicates that although a valid key type it was not expected for use on the given instruction at that time.  This is exactly the case when using a '**db**' variable types with fileIO.  A keySet is not allowed in this case. (RC1 or later)
 
 
 **Keyset not quoted or correctly structured.**
