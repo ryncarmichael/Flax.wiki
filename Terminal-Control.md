@@ -18,7 +18,7 @@ Flax provides a basic subset of escape sequences, but there is nothing stopping 
 clearScreen | 0 | control | Clears the screen but does not home the cursor to the top left of screen.
 clearLine | 1 | control | Clears the line the cursor is on.
 clearHistory | 2 | control | Clears the scroll back history but not the screen.
-setSize | 3 | Control |	Sets the column and row count of the terminal, if supported by your terminal.  Values are loaded into the '**KeyValue**' pairs '**columnCount**' and '**rowCount**'. (RC1 or later)
+resize | 3 | Control |	Alters the column and row count within the terminal, if supported by your terminal.  Values are loaded into the '**KeyValue**' pairs '**columnCount**' and '**rowCount**'. (RC1 or later)
 cursorScreenHome | 4 | control | Moves the cursor to the top left of the screen.
 cursorLineHome | 5 | control | Moves the cursor to the start of the current line.
 cursorUp | 6 | control | Moves the cursor up one row.
