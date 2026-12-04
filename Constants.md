@@ -44,7 +44,7 @@ number | 0 | switch | out | 1 | Forces the '**out**' instruction to always outpu
 openFile | 0 | switch | fileIO | 2 | Switch to control opening of a file for reading.
 purgeFile | 4 | switch | fileIO | 2 | Switch to control cancelling changes to be written to a file without changing the file.
 resetPointer | 5 | switch | fileIO | 2 | Switch to reset the read or write pointer of the file object.
-rowCount | 6 | value | sys | 2 |Controls the number of columns within the terminal, if your terminals supports dynamic changing of size. (RC1 or later)
+rowCount | 6 | value | sys | 2 |Controls the number of rows within the terminal, if your terminals supports dynamic changing of size. (RC1 or later)
 sysPerformance | 0 | value | sys | 2 | Controls the setting of the system performance key value pair.
 terminal | 1 | switch | out | 1 | Allows writing of ANSI sequences to the terminal.
 timerTimeNow | 0 | switch | gt | 1 | Instructs the '**gt**' instruction to get the current Unix time in milliseconds.
