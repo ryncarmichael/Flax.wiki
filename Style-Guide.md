@@ -34,4 +34,4 @@ There is nothing stopping you, however, from laying out the code in whatever man
 
 The above code is a good example of well-formatted code.  All the labels are left-justified, the instructions indented, and the variables defined at the end of the program.
 
-If the program also included subroutines, these would normally be placed after the main loop and after a '**brk**' instruction to prevent program counter overrun, which is where the program counter overruns a subroutine without the subroutine being called.
+If the program also included subroutines, these would normally be placed after the main loop and after a '**brk**' instruction to prevent a program counter overrun, which is where the program counter overruns a subroutine without the subroutine being called.
