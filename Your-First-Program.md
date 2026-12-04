@@ -73,4 +73,4 @@ The last example is the simplest of them all.  It doesn't require any of the com
 	
 	db msg, "Hello, Flax World!\n"
 
-A point to note with this version, though: using the '**out**' method will prompt the compiler to check the string for valid printable characters, and a warning will occur if any value is found outside the printable ASCII range.
+A point to note with this version, though: using the 'out' method will prompt the compiler to check the string for valid printable characters, and a warning or error may occur if any value is found outside the printable ASCII range.
