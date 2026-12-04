@@ -2,7 +2,7 @@ Flax files are purely text-based, so any program capable of editing and saving t
 
 **Editor Choice**
 
-In-house, we recommend '**BBEdit**' from [Bare Bones Software](https://www.barebones.com).  It is a macOS-only application and provides a huge range of customisable options.  It is lightweight, fast, and also provides full support for automation, integration scripts, and code-less language modules, allowing it to be configured as a bespoke development environment.
+In-house, we recommend '**BBEdit**' from [Bare Bones Software](https://www.barebones.com).  It is a macOS-only application and provides a huge range of customisable options.  It is lightweight, fast, and also provides full support for automation, integration scripts, and language modules, allowing it to be configured as a bespoke development environment.
 
 Other popular editors such as '**VSCode**' or '**Sublime Text**' would also be suitable.
 
