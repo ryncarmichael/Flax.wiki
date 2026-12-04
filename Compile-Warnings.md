@@ -16,3 +16,8 @@ The display of warnings can be suppressed with the '**@suppressWarnings**' compi
 **Variable contains non-printable characters.**
 
 > The variable or memory block being printed contains non-printable characters within or outside the ASCII range.
+
+
+**No code has been detected within the IRQ subroutine.**
+
+> Indicates that no code has been found within the IRQ subroutine, which seems illogical and would have a negative impact on performance.
