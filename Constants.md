@@ -23,6 +23,7 @@ autoPauseTime | 2 | value | sys | 2 | Controls the setting of the '**autoPauseTi
 autoSpaceEnabled | 5 | flag | sys | 2 | Controls the enabled state of space separation during numeric print operations.  This is overridden by the '**autoLineFeedEnabled**' flag.
 autoUpperCaseEnabled | 6 | flag | sys | 2 | Controls the enabled state of automatically converting lowercase character key codes to uppercase, which is useful when case sensitivity is not a requirement.
 closeFile | 1 | switch | fileIO | 2 | Switch to control closing a file previously opened for reading or writing
+columnCount | 5| value | sys | 2 |Controls the number of columns within the terminal, if your terminals supports dynamic changing of size. (RC1 or later)
 createFile | 3 | switch | fileIO | 2 | Switch to control creation or overwriting of a file during write operations.
 debugEnabled | 1 | flag | sys | 2 | Controls the enabled state of displaying debug information after program execution.
 deleteFile | 7 | switch | out | 2 | Used by the fileIO subsystem to control the deletion of a file from the file path.
@@ -43,6 +44,7 @@ number | 0 | switch | out | 1 | Forces the '**out**' instruction to always outpu
 openFile | 0 | switch | fileIO | 2 | Switch to control opening of a file for reading.
 purgeFile | 4 | switch | fileIO | 2 | Switch to control cancelling changes to be written to a file without changing the file.
 resetPointer | 5 | switch | fileIO | 2 | Switch to reset the read or write pointer of the file object.
+rowCount | 6 | value | sys | 2 |Controls the number of columns within the terminal, if your terminals supports dynamic changing of size. (RC1 or later)
 sysPerformance | 0 | value | sys | 2 | Controls the setting of the system performance key value pair.
 terminal | 1 | switch | out | 1 | Allows writing of ANSI sequences to the terminal.
 timerTimeNow | 0 | switch | gt | 1 | Instructs the '**gt**' instruction to get the current Unix time in milliseconds.
@@ -57,4 +59,4 @@ value | 0 | switch | sys | 1 | Places the '**sys**' instruction in '**value**' s
 - 'Instruction' is the sub-system within Flax which uses the specified constant.
 - 'Operand' denotes the parameter position on the line of code after the instruction.
 
-Terminal-specific '**words**' for controlling terminal operation are listed in the terminal control section.
+Terminal-specific '**words**' or ANSI sequences for controlling terminal operation are listed in the terminal control section.  The terminal key-value-pairs '**columnCount**' and '**rowCount**' are listed here as they are modified with the '**sys**' instruction.
