@@ -109,7 +109,7 @@ Flax's compiler is extremely thorough in catching most errors during compilation
 
 **The specified file cannot be found.**
 
-> The include file specified cannot be found in the source directory.  Files being included must exist in the same directory as the parent file, or the '**@includePath**', a subdirectory of the parent directory, to adhere to file/path security rules and restrictions.
+> The include file specified cannot be found in the source directory.  Files being included must exist in the same directory as the parent file, or the '**@resourcePath**', a subdirectory of the parent directory, to adhere to file/path security rules and restrictions.
 
 
 **No variables has been defined for use with pointers.**
@@ -122,10 +122,10 @@ Flax's compiler is extremely thorough in catching most errors during compilation
 > Advises that the optional '**@fn**' flag has not been placed before a subroutine or function label.  '**@fn**' is only provided if your editor supports subroutine detection. It has no language use otherwise.
 
 
-**Duplicate or incorrectly structured include path.**
+**Duplicate or incorrectly structured resource path.**
 
-> Indicates that a duplicate or incorrectly formatted '**@includePath**' switch has been detected.  The include path can only be set once and within the parent source file.  Flax has no support for nested include paths. 
+> Indicates that a duplicate or incorrectly formatted '**@resourcePath**' switch has been detected.  The resource path can only be set once and within the parent source file.  Flax has no support for nested resource paths. 
 
-**Invalid include path.**
+**Invalid resource path.**
 
-> The specified include path can either not be found as a subdirectory of the parent source file directory or does not meet file naming requirements.
+> The specified resource path can either not be found as a subdirectory of the parent source file directory or does not meet file naming requirements.
