@@ -5,7 +5,7 @@ Description | Forces an immediate yield.
 
 Allowed&nbsp;Patterns | Details | BitCode
 :-- | :-- | :--:
-yld | Forces an immediate '**yield phase**' by setting the yield phase trigger to true. | **85**
+yld | Forces an immediate '**yield phase**' by setting the yield phase trigger to true. | **86**
 
 
 Notes
