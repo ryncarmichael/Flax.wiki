@@ -17,6 +17,7 @@ autoUpperCaseEnabled | false | Controls the enabled state of the auto upper case
 debugEnabled | false | Controls the enabled state of displaying debug information after program execution.
 divideByZeroErrorEnabled | true | Controls the enabled state of detecting and displaying an error on a divide or modulus divide by zero.
 irqEnabled | false | Controls the enabled state of the IRQ system.
+useResourcePathEnabled | false | Controls whether the resource path is returned instead of the fileIO path.  Needed when loading resources related to your program.
 
 **Setting a runtime flag:**
 
