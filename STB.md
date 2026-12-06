@@ -7,7 +7,7 @@ Allowed&nbsp;Patterns | Details | BitCode
 :-- | :-- | :--:
 stb register | Loads the specified register with the value of '**1**'. | **81**
 stb variable | Loads the first byte of a variable's memory block with the value of '**1**'. | **82**
-stb word | Allows for easy setting of system flag such as '**debugEnabled**' | **83**
+stb word | Allows for easy setting of system flags such as '**debugEnabled**' | **83**
 
 Notes
 :--
