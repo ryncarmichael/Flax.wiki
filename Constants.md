@@ -49,6 +49,7 @@ sysPerformance | 0 | value | sys | 2 | Controls the setting of the system perfor
 terminal | 1 | switch | out | 1 | Allows writing of ANSI sequences to the terminal.
 timerTimeNow | 0 | switch | gt | 1 | Instructs the '**gt**' instruction to get the current Unix time in milliseconds.
 timerTimeSince | 1 | switch | gt | 1 | Instructs the '**gt**' instruction to calculate the difference between the now and since values.
+useResourcePathEnabled | 7 | flag | sys | 2 | Controls whether the resource path is returned instead of the fileIO path.  Needed when loading resources related to your program.
 utf | 5 | switch | out | 1 | Switch to control the output of UTF characters to the console.
 value | 0 | switch | sys | 1 | Places the '**sys**' instruction in '**value**' setting mode.
 
