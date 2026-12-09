@@ -35,7 +35,7 @@ autoPauseTime | 5 | 500 | 20 | Controls the time the runtime thread sleeps durin
 columnCount | 10 | 200 | 80 | Controls the number of columns within the terminal, if your terminals supports dynamic changing of size. (RC1 or later)
 floatingPointPrecision | 1 | 10 | 2 | Controls the number of decimal places that are printed with a floating-point number when output to the console.
 hltPollingTime | 10 | 100 | 20 | Controls the time the '**hlt**' instruction sleeps the main runtime thread before checking the keyboard for a keypress to resume program execution.
-irqPerformance | 20 | 100 | 20 | Control the number of yield phases which have to occur before the IRQ system will trigger.  This setting is also reliant on the IRQ system having been properly configured.
+irqPerformance | 5 | 100 | 20 | Control the number of yield phases which have to occur before the IRQ system will trigger.  This setting is also reliant on the IRQ system having been properly configured.
 rowCount | 10 |	100 | 25 | Controls the number of rows within the terminal, if your terminal support dynamic changing of size. (RC1 or later)
 sysPerformance | 5 | 50000 | 1000 | Controls the number of assembly instructions executed before a yield phase occurs.  Higher numbers offer greater performance, though at the cost of higher CPU loads.
 
