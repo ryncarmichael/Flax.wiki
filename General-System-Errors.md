@@ -22,12 +22,12 @@ This section lists any general system messages which relate to the entire system
 
 **Library file empty or failed loading.**
 
-> Loading the specified library file returned no information, which may indicate the file was empty or failed to load.
+> Loading the '**flax.elib**' library file returned no information, which could indicate the file was empty or failed to load. This may suggest that the Flax compiler and runtime has not been installed correctly with the '**libs**' directory in the same path as the '**flax**' executable and '**runflax**' script.
 
 
 **Library file not found.**
 
-> The specified library file was not found in the libraries directory.
+> The '**flax.elib**' library file was not found in the libraries directory.  This may suggest that the Flax compiler and runtime has not been installed correctly with the '**libs**' directory in the same path as the '**flax**' executable and '**runflax**' script.
 
 
 **Incompatible file type.**
