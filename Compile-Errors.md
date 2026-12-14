@@ -117,7 +117,7 @@ Flax's compiler is extremely thorough in catching most errors during compilation
 > Indicates that a pointer cannot be assigned if no variables have been defined.
 
 
-**Invalid usage of the optional @fn flag.**
+**Invalid usage of '@fn' flag.**
 
 > Advises that the optional '**@fn**' flag has not been placed before a subroutine or function label.  '**@fn**' is only provided if your editor supports subroutine detection. It has no language use otherwise.
 
