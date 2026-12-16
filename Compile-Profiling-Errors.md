@@ -18,11 +18,6 @@
 
 > This is the inverse of the error below.  If there have been subroutine jumps detected, then there should be corresponding '**rts**' instructions. 
 
-**'rts' instruction found with no subroutine jumps detected.**
-
-> As with the '**rti**' instruction, if there have been no subroutine jump instructions found, then there should be no '**rts**' instructions either.
-
-
 **Label name specified on 'lp' instruction not found before loop.**
 
 > The label name specified on the '**lp**' instruction has not been found before the loop statement.  Flax only supports back facing loops so the loop label must be declared before the '**lp**' instruction. 
