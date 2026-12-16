@@ -21,3 +21,8 @@ The display of warnings can be suppressed with the '**@suppressWarnings**' compi
 **No code has been detected within the IRQ subroutine.**
 
 > Indicates that no code has been found within the IRQ subroutine, which seems illogical and would have a negative impact on performance.
+
+
+**'rts' instruction found with no subroutine jump detected.**
+
+> Return from subroutine instruction(s) have been found with out any detected subroutine jumps.  This may indicate a logic error or simply that you have commented out the jump for debugging purposes.
