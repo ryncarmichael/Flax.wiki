@@ -6,6 +6,8 @@ There is no way to decrypt the file, so make sure you keep a copy of your origin
 
 Before encryption, you should also make sure that your code has no errors, as the encryption process does not compile and check your code as part of the process.
 
+**Note**, when encrypting a file, it does not include and encrypt any other files you may have included with the '**@include**' switch.  Include files would need to be encrypted first, if at all, and their names updated in any file before encryption.
+
 If you've encrypted your code and lost the source, we can be contacted through GitHub to assist.  It is important in this case to include your name and copyright information in the file so that we can confirm we are talking to the developer.
 
 ### MacOS eflax launcher.
