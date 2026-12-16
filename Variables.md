@@ -65,6 +65,55 @@ The double variable type is a signed 64-bit floating-point value, allowing for p
 	;A double memory block
 	dd variableName, #10
 
+
+### Variable Lists
+
+The list type declaration of variables and even the single value assigned to a memory-block can be though of as and array type definition in other languages.
+
+
+### Truncation
+
+Flax does not contain a '**trunc**' or a '**round**' operator for the removal of floating points from a double or floating point value.  Assigning a '**dd**' or a double to a '**dw**' or integer type will certainly remove the floating point, though there is no guarantee of the precision during the cast due to the possibility of '**integer overflow**' or '**wrap-around**' as discussed above.
+
+A simple solution to this issue is to perform an '**idiv**' or integer division of '**1**' to the double value.  This has the effect of removing the floating point values while leaving the whole number portion unchanged, and later assignment to a non-floating-point type will then be more precise. 
+
+	lda doubleValue
+	idiv 1
+	sta integerValue	
+	
+	dd doubleValue, 3.14159
+	dw integerValue, 0	
+
+
+### Memory Blocks
+
+Any variable type can also be defined as a memory block using the '**&value**' syntax.  When defining a memory block, the size must be a positive integer greater than '**1**'.
+
+	;Byte type memory block.
+	db variableName, &10
+	
+	;Word or integer type memory block.
+	dw variableName, &10
+	
+	;Float or double type memory block.
+	dd variableName, &10
+
+This method of declaration is a far quicker way of creating a large container of values without needing to list each individually.  The memory block also differs from other variables in that each element is initialised with the value of '**0**'.
+
+
+### Using Offsets
+
+Regardless of variable type or the number of elements contained, the symbols table for the compiled program contains a '**maxOffset**' key for each variable.  This value, which is retrievable with the '**len**' instruction, is provided as a simple way of getting the total number of elements a variable's memory block contains.
+
+This value, when used in conjunction with a pointer or index, provides an easy method to iterate through the elements of a variable's memory block, examining each in turn.
+
+It is important to note, however, that only the '**lda**' and '**sta**' instructions are capable of accepting an offset.  You should also be aware that trying to read or write to a value outside the bounds of the variable will result in a system error.
+
+A good example of using an offset is the first and second '**Hello, Flax World!**' examples in this knowledge base.
+ 
+**Note!** When using an offset when reading from or writing to a file, the action alters the file read or write pointer; for more information, consult the '**FileIO**' section of this knowledge base.
+
+
 ### Files
 
 Within Flax, files are treated like any other variable type.  Their declaration is almost identical to that of a '**db**' quoted string.
