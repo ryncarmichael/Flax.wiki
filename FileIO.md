@@ -61,9 +61,7 @@ A point to note is that no change is made to the file on disk until you close th
 
 ### Using a 'DB' style variable with FileIO. (RC1 or later)
 
-In RC1 or later, you may also use a '**DB**' type variable for a limited subset of FileIO functions: '**fileExists**', '**isValidName**', '**fileSize**' and '**fileInUse**' for checking purposes if you intend to later use the '**DB**' type variable's value in a '**keySet**' for overriding the filename on memory blocks or standard FileIO.
-
-When using any of these '**db**' style checks with FileIO, however, a '**keySet**' is not allowed to be attached to the '**fileIO**' instruction.
+In RC1 or later, you may also use a '**DB**' type variable for a limited subset of FileIO functions: '**fileExists**', '**isValidName**', '**fileSize**' and '**fileInUse**' for checking purposes.
 
 **Checking a file exists.**
 
@@ -73,18 +71,3 @@ When using any of these '**db**' style checks with FileIO, however, a '**keySet*
 	db myFile, "test.txt"
 
 
-### Using a keySet with FileIO. (RC1 or later)
-
-When overriding the filename of a file type with a keySet the name of the alternate file may exist in a '**DB**', '**FILE**' type variable or even a '**quoted string**', but you still need to provide a file variable object for the system to function correctly.  This address loaded into the '**A**' register is needed as it points to the memory address of the file variable we are modifying, even if we never use its original name.
-
-**Overriding a filename with a keySet.**
-
-	;Overriding a filename with a keySet
-	lda #myRealFile
-	in fileIO, fileExists <- "fileName:myFile"
-
-	;Alternate Name
-	db, myFile, "test2.txt"
-	
-	;File Variable 
-	file, myRealFile, "test.txt"
