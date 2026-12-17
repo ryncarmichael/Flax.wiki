@@ -92,16 +92,6 @@ Flax's compiler is extremely thorough in catching most errors during compilation
 > This error usually occurs when the string value is not properly quoted.  It must start and end with a quote character and when evaluated must contain exactly two quotes.  If you want to have quotes in the string when printed to the screen, you need to escape any quotes within the string with a backslash character, e.g.: **\\"**  You can also do the same for line feeds **\n**.
 
 
-**No Instruction with matching key found.**
-
-> Indicates that no instruction or parameter on the line of code is compatible with the specified keyset.
-
-
-**Instruction BitCode incompatible with keySet.**
-
-> Indicates that the instruction bitCode is not compatible with the keySet operation.
-
-
 **Invalid filename for use as an include.**
 
 > Indicated that the filename specified after the '**@inculde**' switch does not meet the required naming standard.
