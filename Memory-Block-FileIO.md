@@ -14,7 +14,7 @@ The only restriction in this process is that the variable must be defined as a m
 
 Errors will be thrown if the variable memory block file has not been found or the '**fileIO**' path has not been set correctly.  Additionally, a runtime error will occur when loading if the memory block variable is not of adequate size to accommodate all the values saved within the file.
 
-If you wish to override the default filename when loading or saving a memory block, then loading the address of a '**db**' quoted string variable into the '**B**' register with the alternate file name is the recommended approach.  The contents of the '**B**' register will be nullified on completion to prevent accidental repeat overriding of filenames.
+If you wish to override the default filename when loading or saving a memory block, then loading the address of a '**db**' quoted string variable into the '**B**' register containing an alternate file name is the recommended approach.  The contents of the '**B**' register will be rendered useless on completion to prevent accidental repeat overriding of filenames.
 
 	lda #altname
 	xch b
