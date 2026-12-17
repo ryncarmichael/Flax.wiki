@@ -94,7 +94,7 @@ If you don't wish to use any of the supplied ANSI sequences, it is easy enough t
 
 	db ansiSequence, 27, 91, 50, 50, 59, 57, 49, 109
 
-The above sequences do exactly the same thing: when output to the console, they set the foreground colour to bright red.
+Both the above sequences do exactly the same thing: when output to the console, they set the foreground colour to bright red.
 
 The quoted sequence is by far the easiest to understand, and during the compile process, the '**ESC**' characters are replaced with the numeric equivalent for escape '**27**'  Using this method and with the addition of an '**;**' between each section, you can chain sequences together into one compound sequence to perform numerous actions.
 
@@ -103,8 +103,6 @@ The compiler also does not append a '**0**' or null terminator to any escape seq
 ### Using a Custom ANSI Sequence
 
 Using custom ANSI sequences is far easier than you might first think.  You just print them directly to the console with the '**out variableName**' syntax.
-
-When used on a keySet you can either enter the sequence implicitly or use a variable, and an error will occur if you attempt to add a keySet when a system sequence is also present.
 
 **Using a custom ANSI sequence.**
 
