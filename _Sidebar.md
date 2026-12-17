@@ -61,7 +61,6 @@
 - [Flags And Key Values Pairs](Flags-And-Key-Values-Pairs)
 - [Includes](Includes)
 - [Interrupt System](Interrupt-System)
-- [Ket Sets](Key-Sets)
 - [Keyboard Input](Keyboard-Input)
 - [Memory Block FileIO](Memory-Block-FileIO)
 - [Pointers](Pointers)
