@@ -5,9 +5,9 @@ Description | Used to perform a modulus division on the value in the '**A**' reg
 
 Allowed&nbsp;Patterns | Details | BitCode
 :-- | :-- | :--:
-mod&nbsp;constant | Provides the remainder after dividing the passed constant into the value held in the '**A**' register. | **78**
-mod&nbsp;register | Provides the remainder after dividing the value held in the named register into the value held in the '**A**' register. | **79**
-mod&nbsp;variable | Provides the remainder after dividing the value held in the first byte of the named variable into the value held in the '**A**' register.  If you need to perform this action with a value held in a later offset of the variable memory block, you'd first need to load that value with the '**lda variable, offset**' instruction and store that value elsewhere before proceeding. | **80**
+mod&nbsp;constant | Provides the remainder after dividing the passed constant into the value held in the '**A**' register. | **77**
+mod&nbsp;register | Provides the remainder after dividing the value held in the named register into the value held in the '**A**' register. | **78**
+mod&nbsp;variable | Provides the remainder after dividing the value held in the first byte of the named variable into the value held in the '**A**' register.  If you need to perform this action with a value held in a later offset of the variable memory block, you'd first need to load that value with the '**lda variable, offset**' instruction and store that value elsewhere before proceeding. | **79**
 
 
 Notes 
