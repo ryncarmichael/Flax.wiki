@@ -83,7 +83,6 @@
 - [ABS](ABS)
 - [ADD](ADD)
 - [BRK](BRK)
-- [CSP](CSP)
 - [CMP](CMP)
 - [DEC](DEC)
 - [DIV](DIV)
