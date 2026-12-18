@@ -6,7 +6,7 @@ Description | Forces the interrupt system to fire.
 
 Allowed&nbsp;Patterns | Details | BitCode
 :-- | :-- | :--:
-irq | Forces the interrupt system to activate by triggering a yield phase and setting the interrupt trigger value to true. | **84**
+irq | Forces the interrupt system to activate by triggering a yield phase and setting the interrupt trigger value to true. | **83**
 
 
 
