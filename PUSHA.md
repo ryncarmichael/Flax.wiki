@@ -5,7 +5,7 @@ Description | Places the values of all system registers onto the stack.
 
 Allowed&nbsp;Patterns | Details | BitCode
 :-- | :-- | :--:
-pusha | Places the current values of all system registers onto the stack. | **74**
+pusha | Places the current values of all system registers onto the stack. | **73**
 
 
 Notes
