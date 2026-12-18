@@ -12,7 +12,9 @@ Loading a memory block is equally simple, as shown below.
 
 The only restriction in this process is that the variable must be defined as a memory block with more than one element.  Any of the numeric variable types are compatible with the system.
 
-Errors will be thrown if the variable memory block file has not been found or the '**fileIO**' path has not been set correctly.  A runtime error will also occur when loading if the destination memory block is not of adequate size to accommodate all the values saved within the file.
+Errors will be thrown if the memory block file cannot be found or the 'fileIO' path has not been set correctly.
+
+A runtime error will also occur when loading if the destination memory block is not of adequate size to accommodate all the values saved within the file.
 
 ### Overriding the default filename.
 
@@ -28,4 +30,4 @@ You can override the default filename when loading or saving a memory block by l
 
 An error will be thrown if the value in the '**B**' register does not point to a variable address containing a valid filename which conforms to all file naming rules.
 
-As the override switch implies an intent to override the default filename, even if the loaded variable address points to that of the memory block being saved, an error will still be displayed.
+As the override switch implies an intent to override the default filename, even if the loaded variable address points to that of the memory block being altered, an error will still be displayed.
