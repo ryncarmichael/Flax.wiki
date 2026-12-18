@@ -5,7 +5,7 @@ Description | Restores the values of all system registers previously placed on t
 
 Allowed&nbsp;Patterns | Details | BitCode:
 :-- | :-- | :--:
-popa | Restore the values of all system register previously stored on the stack. | **75**
+popa | Restore the values of all system register previously stored on the stack. | **74**
 
 
 Notes 
