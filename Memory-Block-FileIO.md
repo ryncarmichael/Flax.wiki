@@ -26,6 +26,6 @@ You can override the default filename when loading or saving a memory block by l
 
 	db altName, "test.csv"
 
-An error will be thrown if the value in the '**B**' register does not point to a valid variable address containing a filename which conforms to all file naming rules.
+An error will be thrown if the value in the '**B**' register does not point to a variable address containing a valid filename which conforms to all file naming rules.
 
 As the override switch implies an intent to override the default filename, even if the loaded variable address points to that of the memory block being saved, an error will still be displayed.
