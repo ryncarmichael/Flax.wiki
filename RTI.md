@@ -5,7 +5,7 @@ Description | Adjusts the value of the program counter to its prior position whe
 
 Allowed&nbsp;Patterns | Details | BitCode
 :-- | :-- | :--:
-rti | Returns to a position in code by adjusting the value of the program counter, restoring the program counter's prior position stored on the '**execution stack**' when the '**IRQ**' was triggered.  At the same time, the internal '**irqActive**' register is set to false. | **76**
+rti | Returns to a position in code by adjusting the value of the program counter, restoring the program counter's prior position stored on the '**execution stack**' when the '**IRQ**' was triggered.  At the same time, the internal '**irqActive**' register is set to false. | **75**
 
 
 Notes
