@@ -12,14 +12,16 @@ Loading a memory block is equally simple, as shown below.
 
 The only restriction in this process is that the variable must be defined as a memory block with more than one element.  Any of the numeric variable types are compatible with the system.
 
-Errors will be thrown if the variable memory block file has not been found or the '**fileIO**' path has not been set correctly.  Additionally, a runtime error will occur when loading if the memory block variable is not of adequate size to accommodate all the values saved within the file.
+Errors will be thrown if the variable memory block file has not been found or the '**fileIO**' path has not been set correctly.  A runtime error will also occur when loading if the destination memory block is not of adequate size to accommodate all the values saved within the file.
 
-If you wish to override the default filename when loading or saving a memory block, then loading the address of a '**db**' quoted string variable into the '**B**' register containing an alternate file name is the recommended approach.  The contents of the '**B**' register will be rendered useless on completion to prevent accidental repeat overriding of filenames.
+### Overriding the default filename.
+
+You can override the default filename when loading or saving a memory block by loading the '**B**' register with the address of a '**db**' quoted filename.  You are also required to add the '**true**' flag to the '**in memBlock**' or '**out memBlock**' calls to inform the system that you genuinely wish to override the filename and haven't simply made a mistake.
 
 	lda #altName
 	xch b
 
 	lda #variableName
-	in memBlock
+	in memBlock, true
 
 	db altName, "test.csv"
