@@ -16,7 +16,7 @@ Errors will be thrown if the variable memory block file has not been found or th
 
 If you wish to override the default filename when loading or saving a memory block, then loading the address of a '**db**' quoted string variable into the '**B**' register containing an alternate file name is the recommended approach.  The contents of the '**B**' register will be rendered useless on completion to prevent accidental repeat overriding of filenames.
 
-	lda #altname
+	lda #altName
 	xch b
 
 	lda #variableName
