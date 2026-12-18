@@ -5,9 +5,9 @@ Description | Sets the specified destination, as true, ie '**1**'.
 
 Allowed&nbsp;Patterns | Details | BitCode
 :-- | :-- | :--:
-stb register | Loads the specified register with the value of '**1**'. | **81**
-stb variable | Loads the first byte of a variable's memory block with the value of '**1**'. | **82**
-stb word | Allows for easy setting of system flags such as '**debugEnabled**' | **83**
+stb register | Loads the specified register with the value of '**1**'. | **80**
+stb variable | Loads the first byte of a variable's memory block with the value of '**1**'. | **81**
+stb word | Allows for easy setting of system flags such as '**debugEnabled**' | **82**
 
 Notes
 :--
