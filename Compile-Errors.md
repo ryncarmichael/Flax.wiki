@@ -12,7 +12,7 @@ Flax's compiler is extremely thorough in catching most errors during compilation
 
 
 
-**Invalid Pattern/State.**
+**Invalid Pattern.**
 
 > This is the normal output by the compiler when the pattern constructed for the line of code being compiled has not been found in the patterns library, or the current system state does not allow the instruction to be configured in such a manner.
 
