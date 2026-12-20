@@ -1,6 +1,6 @@
 Flax has inbuilt file input and output capabilities, though to adhere to system security rules, file access is limited to the current directory or a subdirectory of where your flax files are stored.
 
-This subdirectory is set using the '**@fileIOPath**' inline compiler switch.  The directory must exist before execution.  It is **NOT**, created automatically by the system.
+If required, this subdirectory, or path, is set using the '**@fileIOPath**' inline compiler switch.  The directory must exist before execution.  It is **NOT** created automatically by the system, and a compile error will result if not found.
 
 Filenames and directories are not allowed to contain path modifiers or special characters as listed below.
 
