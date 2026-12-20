@@ -70,7 +70,7 @@ A point to note is that no change is made to the file on disk until you close th
 
 ### Using a 'db' type variable with FileIO. (RC1 or later)
 
-In RC1 or later, you may also use a '**DB**' type variable for a limited subset of FileIO functions: '**fileExists**', '**isValidName**', '**fileSize**' and '**fileInUse**' for checking purposes.
+In RC1 or later, you may also use a '**db**' type variable for a limited subset of FileIO functions: '**fileExists**', '**isValidName**', '**fileSize**' and '**fileInUse**' for checking purposes.
 
 **Checking a file exists.**
 
