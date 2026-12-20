@@ -1,4 +1,14 @@
-Flax has inbuilt file input and output capabilities, though to adhere to file system security rules, file access is limited to the current directory or a subdirectory of where your flax files are stored.  The subdirectory is set using the '**@fileIOPath**' compiler inline switch.  Filenames are not allowed to contain path modifiers.  The fileIO directory must be created before execution.  It is NOT, created automatically by the system.
+Flax has inbuilt file input and output capabilities, though to adhere to system security rules, file access is limited to the current directory or a subdirectory of where your flax files are stored.
+
+This subdirectory is set using the '**@fileIOPath**' inline compiler switch.  The directory must exist before execution.  It is **NOT**, created automatically by the system.
+
+Filenames and directories are not allowed to contain path modifiers or special characters as listed below.
+
+### File Naming Restrictions
+
+To maintain compatibility across operating systems as well as enforcing strict adherence to our security rules, the following characters, including '**spaces**' and the '**..**' path component, are not allowed within file or directory names.
+
+	:  ..  /  ~  \  "  <  > |  ?  *  '  ;  ,  [  ]  {  }  (  )  =  `  !  @  $  %  ^  &
 
 **Standard FileIO**
 
