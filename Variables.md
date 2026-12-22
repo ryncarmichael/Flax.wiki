@@ -32,7 +32,7 @@ Although declarations of all types are similar, the byte is the only type capabl
 	db variableName, "Hello, Flax World!"
 
 	;A byte type memory block
-	db variableName, #10
+	db variableName, &10
 
 If you wish to have quotes contained within your string, they are required to be '**escaped**' with a '**\\**' character.  The same is true when including control characters such as line feeds.
 
@@ -50,7 +50,7 @@ The word or integer variable type is a signed 64-bit non-floating-point value, a
 	dw variableName, 0, 1, 2, -3, 4 ,5
 
 	;A word memory block
-	dw variableName, #10
+	dw variableName, &10
 
 ### Double (dd)
 
@@ -63,7 +63,7 @@ The double variable type is a signed 64-bit floating-point value, allowing for p
 	dd variableName, 0, 1.5, 2, -3, 4 ,57.6
 
 	;A double memory block
-	dd variableName, #10
+	dd variableName, &10
 
 
 ### Variable Lists
