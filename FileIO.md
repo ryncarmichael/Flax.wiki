@@ -6,7 +6,7 @@ Filenames and directories are not allowed to contain path modifiers or special c
 
 ### File Naming Restrictions
 
-To maintain compatibility across operating systems as well as enforcing strict adherence to our security rules, the following characters, including '**spaces**' and the '**..**' path component, are not allowed within file or directory names.
+To maintain compatibility across operating systems as well as enforcing strict adherence to our security rules, the following characters, including '**spaces**', null characters or path components such as '**..**', '**/**' or '**\\**', are not allowed within file or directory names.
 
 	:  ..  /  ~  \  "  <  > |  ?  *  '  ;  ,  [  ]  {  }  (  )  =  `  !  @  $  %  ^  &
 
