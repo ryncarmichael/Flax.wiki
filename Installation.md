@@ -51,4 +51,4 @@ Another solution is to run the following command in the terminal, which does eve
 
 ### macOS 27.3 Golden Gate
 
-The easiest solution of all if you are running macOS 27.3 '**Golden Gate**' is that you can add Terminal to the '**Developer Tools**' list in '**System Settings**' '**Privacy and Security**'.  Doing this avoids any of the pain above and allows Terminal to run Flax locally while still maintaining local security rules.
+The easiest solution of all if you are running macOS 27.3 '**Golden Gate**' is that you can add Terminal to the '**Developer Tools**' list in '**System Settings**' / '**Privacy and Security**'.  Doing this avoids any of the pain above and allows Terminal to run Flax locally while still maintaining local security rules.
